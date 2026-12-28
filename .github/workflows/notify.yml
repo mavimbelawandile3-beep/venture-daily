@@ -1,0 +1,32 @@
+name: Weekly notifications
+
+on:
+  schedule:
+    - cron: "23 4 * * 1"   # Monday, about 06:23 in South Africa: motivation
+    - cron: "23 14 * * 5"  # Friday, about 16:23 in South Africa: the week's opportunities
+  workflow_dispatch:
+    inputs:
+      kind:
+        description: Which notification to send now
+        type: choice
+        options: [test, monday, friday]
+        default: test
+
+permissions:
+  contents: read
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install --quiet pywebpush==2.5.0
+      - name: Send
+        env:
+          PUSH_SETUP: ${{ secrets.PUSH_SETUP }}
+          KIND: ${{ inputs.kind || (github.event.schedule == '23 4 * * 1' && 'monday' || 'friday') }}
+        run: python scripts/notify.py "$KIND"

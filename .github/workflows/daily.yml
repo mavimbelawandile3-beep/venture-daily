@@ -1,0 +1,48 @@
+name: Daily update
+
+# Refreshes news, opportunities and videos, then publishes the app. Times are UTC (South Africa is UTC+2).
+on:
+  schedule:
+    - cron: "17 3 * * *"   # about 05:17 in South Africa
+    - cron: "37 13 * * *"  # about 15:37, so Friday's notification has fresh data
+  push:
+    branches: [main]
+    paths: ["site/**", "scripts/update.py", ".github/workflows/daily.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Fetch the latest news, opportunities and videos
+        run: python scripts/update.py
+      - name: Save the new data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data
+          git diff --cached --quiet || git commit -m "Daily data update"
+          git pull --rebase --quiet && git push --quiet
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v5
