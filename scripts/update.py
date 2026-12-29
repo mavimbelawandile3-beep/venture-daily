@@ -78,7 +78,7 @@ CHANNELS = [("Y Combinator", "UCcefcZRL2oaA_uBNeo5UOWg"), ("Harvard Business Rev
             ("How I Built This", "UCpgddymxIIzX914mF6BnzzQ"), ("Noah Kagan", "UCF2v8v8te3_u4xhIQ8tGy1g"), ("CNBC Make It", "UCH5_L3ytGbBziX0CLuYdQ1Q"), ("Company Man", "UCb4xHi3i7upzKMaLrauVFtg")]
 TIKTOK = [("Alex Hormozi", "ahormozi"), ("Harvard Business Review", "harvardbusinessreview"), ("Forbes", "forbes"), ("Entrepreneur", "entrepreneur"), ("Inc.", "inc"), ("Gary Vaynerchuk", "garyvee")]
 TEACHES = re.compile(r"\b(business\w*|money|costs?|revenue|brand\w*|advertis\w*|econom\w*|millions?|scal(?:e|ing)|grow\w*|contracts?|tenders?|budget\w*|debt\w*|retail\w*|start-?ups?|strateg\w*|entrepreneur\w*|founders?|custom\w+|pric\w+|profit\w*|cash|financ\w*|account\w*|market\w*|sell\w*|sales|lead\w*|manage\w*|team\w*|hir\w+|negotiat\w*|risk\w*|invest\w*|compan\w+|construction|contractor\w*|econom\w*|decision\w*|productiv\w*|project\w*)\b", re.I)
-PROMO = re.compile(r"\b(DM (?:me|us)?|sale|% ?off|giveaway|link in bio|live ?stream|trailer|black friday|cyber monday|webinar|bootcamp|highlights?|now live|project management software|cost management software|ProjectManager|social short|interview \d+|alcohol|gender based|screen|register now|election|trump|gaza|israel|iran|war|astronaut\w*|dating|holiday\w*)\b", re.I)
+PROMO = re.compile(r"\b(DM|sale|% ?off|giveaway|link in bio|live ?stream|trailer|black friday|cyber monday|webinar|bootcamp|highlights?|now live|project management software|cost management software|ProjectManager|social short|interview \d+|alcohol|gender based|screen|register now|election|trump|gaza|israel|iran|war|astronaut\w*|dating|holiday\w*)\b", re.I)
 
 # Stories come from Wikipedia, which allows reuse with credit. These lists are used first; categories follow, so the supply does not run out.
 WON = ["Whitey Basson", "Adrian Gore", "Aliko Dangote", "Madam C. J. Walker", "Koos Bekker", "Sol Kerzner", "Soichiro Honda", "Bethlehem Tilahun Alemu", "Mark Shuttleworth", "Sam Walton", "Tony Elumelu", "Ingvar Kamprad", "Anton Rupert", "Mo Ibrahim", "Anita Roddick",
@@ -306,9 +306,9 @@ def tiktok(job):
     try:
         page = fetch("https://www.tiktok.com/embed/@" + user).decode("utf-8", "replace")
         out = []
-        for m in re.finditer(r'"id":"(\d{17,20})"', page):
-            d = re.search(r'"desc":"((?:[^"\\]|\\.)*)"', page[m.end():m.end() + 6000])
-            text = clean(json.loads('"' + d[1] + '"')) if d else ""
+        # The page also holds the creator's own number, so take only a number that is followed by a description.
+        for m in re.finditer(r'"id":"(\d{17,20})","desc":"((?:[^"\\]|\\.)*)"', page):
+            text = clean(json.loads('"' + m[2] + '"'))
             title = clean(re.sub(r"[#@]\S+", "", text), 90)
             if len(title) > 15 and not PROMO.search(text) and TEACHES.search(title) and m[1] not in [o["id"] for o in out]:
                 out.append({"id": m[1], "title": title, "by": name, "user": user, "k": "tt"})
