@@ -1,6 +1,6 @@
 name: Daily update
 
-# Refreshes news, opportunities and videos, then publishes the app. Times are UTC (South Africa is UTC+2).
+# Refreshes news, opportunities, stories and videos, then publishes the app. Times are UTC (South Africa is UTC+2).
 on:
   schedule:
     - cron: "17 3 * * *"   # about 05:17 in South Africa
@@ -31,7 +31,7 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
-      - name: Fetch the latest news, opportunities and videos
+      - name: Fetch the latest news, opportunities, stories and videos
         run: python scripts/update.py
       - name: Save the new data
         run: |
@@ -40,6 +40,11 @@ jobs:
           git add site/data
           git diff --cached --quiet || git commit -m "Daily data update"
           git pull --rebase --quiet && git push --quiet
+      - name: Mark this version, so phones update by themselves
+        run: |
+          BUILD=$(find site -type f -not -path 'site/data/*' | LC_ALL=C sort | xargs sha256sum | sha256sum | cut -c1-12)
+          sed -i "s/__BUILD__/$BUILD/" site/sw.js
+          grep -q "venture-app-$BUILD" site/sw.js
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
