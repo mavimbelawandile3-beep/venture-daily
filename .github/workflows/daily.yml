@@ -25,7 +25,7 @@ jobs:
     timeout-minutes: 15
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
@@ -39,7 +39,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add site/data
           git diff --cached --quiet || git commit -m "Daily data update"
-          git pull --rebase --quiet && git push --quiet
+          git pull --rebase -X theirs --quiet && git push --quiet
       - name: Mark this version, so phones update by themselves
         run: |
           BUILD=$(find site -type f -not -path 'site/data/*' | LC_ALL=C sort | xargs sha256sum | sha256sum | cut -c1-12)
@@ -49,5 +49,17 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site
+      # GitHub sometimes cannot see the package straight after the upload, so wait and try twice more.
       - id: deploy
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 45
+      - id: deploy2
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - if: steps.deploy2.outcome == 'failure'
+        run: sleep 120
+      - if: steps.deploy2.outcome == 'failure'
         uses: actions/deploy-pages@v5
