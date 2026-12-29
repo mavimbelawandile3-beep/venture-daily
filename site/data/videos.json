@@ -1,12 +1,131 @@
 {
-"updated": "2026-12-29T10:52:04Z",
-"videos": [
+"batches": [
 {
-"id": "8Yc3dNWlbUg",
-"title": "How To Rethink Your Relationship With Alcohol This Year",
-"by": "The Conversation Capital (SA)",
-"date": "2026-12-25T10:00:08Z"
+"n": 1,
+"date": "2026-12-29",
+"items": [
+{
+"id": "vMWRvXtj3iQ",
+"title": "From Her Garage to 500 Retail Stores: How They Built a Chilli Business",
+"by": "Entrepreneurs Chat Podcast (SA)",
+"date": "2026-11-19T16:00:08Z"
 },
+{
+"id": "dCLWb-TJvA8",
+"title": "Economic Security and the New World Order",
+"by": "Stanford Graduate School of Business",
+"date": "2026-12-10T20:52:19Z"
+},
+{
+"id": "Rfpi6bIkN-U",
+"title": "How AI changes Alphabet Inc's cash flow statement",
+"by": "The Finance Storyteller",
+"date": "2026-12-01T14:00:24Z"
+},
+{
+"id": "x-BcBI5nBQM",
+"title": "CASH FLOW STATEMENT: Explained in (Almost) 2 Minutes!",
+"by": "Accounting Stuff",
+"date": "2026-11-17T22:24:24Z"
+},
+{
+"id": "wbv_8COWCms",
+"title": "How close is your new business project to success",
+"by": "Strategyzer",
+"date": "2026-09-03T13:43:25Z"
+},
+{
+"id": "cBdes-dvhEI",
+"title": "How to Lead a Business in an Uncertain World | Sergei Guriev, Dean of London Business School",
+"by": "London Business School",
+"date": "2026-12-08T10:02:11Z"
+},
+{
+"id": "8iwS2kC7zvQ",
+"title": "Branding Strategies for Businesses",
+"by": "Tony Elumelu Foundation",
+"date": "2026-12-21T14:08:17Z"
+},
+{
+"id": "-JbHJ0Off-s",
+"title": "How to Create a Project Schedule (and Make It Realistic)",
+"by": "ProjectManager",
+"date": "2026-12-07T16:55:14Z"
+},
+{
+"id": "JAmLnjhHEgQ",
+"title": "How Sushi Broke the Restaurant Business",
+"by": "Modern MBA",
+"date": "2026-07-26T16:00:07Z"
+},
+{
+"id": "sBhvq0YSaps",
+"title": "How I Turned Riding Boots Into a $1B/Year Business | Ariat",
+"by": "How I Built This",
+"date": "2026-12-28T11:10:22Z"
+},
+{
+"id": "7602332913333472525",
+"title": "DM “MAP” to get your $100M scaling roadmap",
+"by": "Alex Hormozi",
+"user": "ahormozi",
+"k": "tt"
+},
+{
+"id": "7670985983726259469",
+"title": "AI is reshaping every industry, but the hardest questions leaders face aren’t…",
+"by": "Harvard Business Review",
+"user": "harvardbusinessreview",
+"k": "tt"
+},
+{
+"id": "6941021598350885894",
+"title": "The Future Of Career Growth Isn’t About Climbing The Corporate Ladder",
+"by": "Forbes",
+"user": "forbes",
+"k": "tt"
+},
+{
+"id": "6745457728558547974",
+"title": "Shark Tank star Robert Herjavec says any small business's problems can be solved by one…",
+"by": "Entrepreneur",
+"user": "entrepreneur",
+"k": "tt"
+},
+{
+"id": "6756674089937306629",
+"title": "Fake it till you make it! How the founder of Oishii went from unanswered cold emails to…",
+"by": "Inc.",
+"user": "inc",
+"k": "tt"
+},
+{
+"id": "7033061794172194053",
+"title": "Reply to Success too soon often comes at a price ..Find your balance of your ambition and…",
+"by": "Gary Vaynerchuk",
+"user": "garyvee",
+"k": "tt"
+},
+{
+"id": "7723970558269951245",
+"title": "All Businesses Are The Same",
+"by": "Alex Hormozi",
+"user": "ahormozi",
+"k": "tt"
+},
+{
+"id": "7671294444443913485",
+"title": "Journalist Josh Tyrangiel says one of the biggest mistakes companies make is treating AI…",
+"by": "Harvard Business Review",
+"user": "harvardbusinessreview",
+"k": "tt"
+}
+]
+},
+{
+"n": 0,
+"date": "2026-12-28",
+"items": [
 {
 "id": "2tofyrd9S_o",
 "title": "From Living In The Streets To Building 6 Businesses. Brewery, Construction, Bakery, Loans, Taverns.",
@@ -20,34 +139,10 @@
 "date": "2026-12-22T15:00:07Z"
 },
 {
-"id": "vvzj7-4AxBE",
-"title": "Ep84 “Are Rich People Really Paying Less Tax?” with Mark Vorsatz",
-"by": "Stanford Graduate School of Business",
-"date": "2026-12-18T17:27:24Z"
-},
-{
-"id": "lI2MR-Y3UCQ",
-"title": "We Give People At Work Too Much Power | Why Compartmentalizing Helps",
-"by": "The Conversation Capital (SA)",
-"date": "2026-12-18T10:00:04Z"
-},
-{
-"id": "fs5Xl4p7J6Y",
-"title": "Executive Challenge 2026 | Social Short",
-"by": "Stanford Graduate School of Business",
-"date": "2026-12-17T20:56:26Z"
-},
-{
 "id": "-tbgU2x_hF4",
 "title": "He Quit His Job At Nedbank To Help Small Businesses Raise Millions. 2027 Funding Masterclass",
 "by": "Entrepreneurs Chat Podcast (SA)",
 "date": "2026-12-17T16:00:09Z"
-},
-{
-"id": "X4C-gcLeqQQ",
-"title": "Executive Challenge 2026",
-"by": "Stanford Graduate School of Business",
-"date": "2026-12-16T18:17:13Z"
 },
 {
 "id": "889ijTNlWYM",
@@ -56,22 +151,10 @@
 "date": "2026-12-16T17:39:32Z"
 },
 {
-"id": "cg-hhrSNXtg",
-"title": "How DoorDash Is Building For The Agentic Era",
-"by": "Y Combinator",
-"date": "2026-12-15T15:00:13Z"
-},
-{
 "id": "Z8Q1m2TG67c",
 "title": "Inside Stanford LEAD - Faculty Director Perspective, Real Experiences, and Candid Answers",
 "by": "Stanford Graduate School of Business",
 "date": "2026-12-14T21:24:39Z"
-},
-{
-"id": "GFD5xYQMrB4",
-"title": "Fighting Gender Based Violence From Inside The Corporate World",
-"by": "The Conversation Capital (SA)",
-"date": "2026-12-12T07:01:08Z"
 },
 {
 "id": "25VHzDgoNSA",
@@ -104,22 +187,10 @@
 "date": "2026-12-08T15:24:18Z"
 },
 {
-"id": "JytLB_-Har4",
-"title": "NCS 2026 | SAWIC President Clara Sodlulashe-Mwenze on Empowerment and Implementation",
-"by": "cidb South Africa",
-"date": "2026-12-08T14:59:17Z"
-},
-{
 "id": "K4_qsdSFHiM",
 "title": "NCS 2026 | Carol Mokgadi Phiri: Equipping Contractors to Build South Africa",
 "by": "cidb South Africa",
 "date": "2026-12-08T14:54:47Z"
-},
-{
-"id": "JPt21ArQ8Ec",
-"title": "Robotics Hype vs. Reality | YC Paper Club",
-"by": "Y Combinator",
-"date": "2026-12-07T15:00:29Z"
 },
 {
 "id": "O2NZbIlHUB4",
@@ -134,28 +205,10 @@
 "date": "2026-12-04T10:00:14Z"
 },
 {
-"id": "um23OoE6Th0",
-"title": "NCS 2025 Progress Report Highlights",
-"by": "cidb South Africa",
-"date": "2026-12-04T09:47:16Z"
-},
-{
-"id": "9aJ_0iV_E1k",
-"title": "NCS 2026 Interview 8",
-"by": "cidb South Africa",
-"date": "2026-12-04T08:18:48Z"
-},
-{
 "id": "4cMBPHmahTw",
 "title": "She Left Her Township. Now Her E-commerce Business Makes Millions.",
 "by": "Entrepreneurs Chat Podcast (SA)",
 "date": "2026-12-03T16:00:09Z"
-},
-{
-"id": "78uR65ljtUU",
-"title": "He Helped Build Grok. Now He’s Betting Against the Labs.",
-"by": "Y Combinator",
-"date": "2026-12-02T17:45:54Z"
 },
 {
 "id": "AOyKipV8Be8",
@@ -168,6 +221,8 @@
 "title": "I 10Xed My Income When I Started Selling To Rich People",
 "by": "Entrepreneurs Chat Podcast (SA)",
 "date": "2026-11-26T16:00:24Z"
+}
+]
 }
 ]
 }
