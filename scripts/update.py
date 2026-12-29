@@ -1,4 +1,4 @@
-"""Daily refresh: news, opportunities and new videos -> site/data/*.json. Standard library only.
+"""Daily refresh: news and opportunities. Every two weeks: new stories and videos -> site/data/. Standard library only.
 
 A source that fails is skipped and the previous items are kept, so one bad feed never empties the app.
 """
@@ -29,6 +29,11 @@ POLITICS = re.compile(r"\b(parliament\w*|president\w*|minister\w*|cabinet|ANC|EF
 WORLD = re.compile(r"\b(president\w*|prime minister|PM|minister\w*|Trump|Putin|Xi|elections?|vote[srd]?|voting|parliament\w*|congress|senate|government\w*|war|strikes?|attack\w*|sanctions?|"
                    r"UN|EU|NATO|BRICS|G20|talks|troops|ceasefire|military|missiles?|leaders?|treaty|tariffs?|protest\w*|coup|borders?|diplomat\w*|summit|policy|court|opposition|nuclear|rebels?|peace)\b")
 SA_WORDS = re.compile(r"\b(South Africa\w*|SA|ANC|DA|EFF|MK Party|GNU|IFP|ActionSA|Ramaphosa|Gauteng|Cape Town|Johannesburg|Tshwane|Durban|KZN|Western Cape)\b")
+INVEST = re.compile(r"\b(invest\w*|JSE|ETFs?|unit trusts?|shares?|stocks?|bonds?|dividends?|REITs?|portfolio\w*|retirement|tax-free savings|interest rates?|yields?|gold price|rand|markets?|listing|IPO|private equity)\b", re.I)
+# Search results for "invest" are full of other countries, share tips and adverts. Keep South African subjects or newspapers.
+LOCAL = re.compile(r"\b(JSE|Johannesburg|Reserve Bank|SARB|Eskom|Transnet|Satrix|Sygnia|Allan Gray|EasyEquities|tax-free savings|retail savings bonds?|the rand)\b", re.I)
+LOCAL_PRESS = re.compile(r"Business Day|BusinessLIVE|Business Live|Daily Investor|IOL|News24|Moneyweb|BusinessTech|Daily Maverick|Citizen|TimesLIVE|Sowetan|Engineering News|Mining Weekly|Bizcommunity|SAnews|MyBroadband|Currency News|Financial Mail|EWN|Eyewitness|Property24|JSE", re.I)
+TIPS = re.compile(r"price prediction|price target|stock (?:has|jumped|soars|surges)|crash|advertis|sports?|darling|worth buying|stock picks|think twice|how to (?:trade|buy)|momentum shift|stocks? to (?:buy|watch)|Zacks", re.I)
 # (name, url, filter or None)
 NEWS = {
     "saBusiness": [("BusinessTech", "https://businesstech.co.za/news/feed/", None), ("Moneyweb", "https://www.moneyweb.co.za/feed/", None),
@@ -39,6 +44,9 @@ NEWS = {
                       ("CNBC", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147", None)],
     "worldPolitics": [("BBC", "https://feeds.bbci.co.uk/news/world/rss.xml", WORLD), ("Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml", WORLD),
                       ("The Guardian", "https://www.theguardian.com/world/rss", WORLD)],
+    "investing": [("Google News", gnews("South Africa (JSE OR ETF OR \"unit trust\" OR \"tax-free savings\" OR \"retail savings bonds\" OR REIT) (invest OR investors OR investment) when:5d"), INVEST),
+                  ("Google News", gnews("South Africa investment opportunity (infrastructure OR property OR energy OR \"private equity\" OR listing) when:7d"), INVEST),
+                  ("Moneyweb", "https://www.moneyweb.co.za/feed/", INVEST), ("BusinessTech", "https://businesstech.co.za/news/feed/", INVEST), ("CNBC", "https://www.cnbc.com/id/15839069/device/rss/rss.html", INVEST)],
 }
 SPORT = re.compile(r"\b(cricket|rugby|football|soccer|springbok\w*|proteas|bafana|premier league|world cup|afcon|test match|wicket\w*|striker|motorsport|spinners?)\b", re.I)
 
@@ -64,7 +72,31 @@ SECTORS = [
     ("Software & technology", re.compile(r"\b(software|ICT|website|web|data cent(?:re|er)|database|cyber\w*|cloud|digital|computers?|laptops?|internet|storage facility|metadata)\b", re.I)),
 ]
 CHANNELS = [("Y Combinator", "UCcefcZRL2oaA_uBNeo5UOWg"), ("Harvard Business Review", "UCWo4IA01TXzBeGJJKWHOG9g"), ("Stanford Graduate School of Business", "UCGwuxdEeCf0TIA2RbPOj-8g"),
-            ("Entrepreneurs Chat Podcast (SA)", "UCYo0j8cFLWX600sCslKdbQg"), ("The Conversation Capital (SA)", "UCTvKvD5mBHIJO_pHZBAThFQ"), ("cidb South Africa", "UCUCAbdPhQ3na5apwlnjCSfA")]
+            ("Entrepreneurs Chat Podcast (SA)", "UCYo0j8cFLWX600sCslKdbQg"), ("The Conversation Capital (SA)", "UCTvKvD5mBHIJO_pHZBAThFQ"), ("cidb South Africa", "UCUCAbdPhQ3na5apwlnjCSfA"),
+            ("The Finance Storyteller", "UCQQJnyU8fALcOqqpyyIN4sg"), ("Accounting Stuff", "UCYJLdSmyKoXCbnd-pklMn5Q"), ("Strategyzer", "UCPVreN9tVxFY2RgWeENShpg"), ("London Business School", "UCRPKXKBG8n6r6vIXoxsD2pQ"),
+            ("INSEAD", "UC9aeQQ-NqjHS3nfiod2PMSA"), ("Tony Elumelu Foundation", "UCnBv-I57230nVkBW_aF-TTA"), ("ProjectManager", "UCUr0u2WqDWBdxrHnM1nRZiA"), ("Modern MBA", "UCbzVRTkX3bzNZuBd9In4XyA"),
+            ("How I Built This", "UCpgddymxIIzX914mF6BnzzQ"), ("Noah Kagan", "UCF2v8v8te3_u4xhIQ8tGy1g"), ("CNBC Make It", "UCH5_L3ytGbBziX0CLuYdQ1Q"), ("Company Man", "UCb4xHi3i7upzKMaLrauVFtg")]
+TIKTOK = [("Alex Hormozi", "ahormozi"), ("Harvard Business Review", "harvardbusinessreview"), ("Forbes", "forbes"), ("Entrepreneur", "entrepreneur"), ("Inc.", "inc"), ("Gary Vaynerchuk", "garyvee")]
+TEACHES = re.compile(r"\b(business\w*|money|costs?|revenue|brand\w*|advertis\w*|econom\w*|millions?|scal(?:e|ing)|grow\w*|contracts?|tenders?|budget\w*|debt\w*|retail\w*|start-?ups?|strateg\w*|entrepreneur\w*|founders?|custom\w+|pric\w+|profit\w*|cash|financ\w*|account\w*|market\w*|sell\w*|sales|lead\w*|manage\w*|team\w*|hir\w+|negotiat\w*|risk\w*|invest\w*|compan\w+|construction|contractor\w*|econom\w*|decision\w*|productiv\w*|project\w*)\b", re.I)
+PROMO = re.compile(r"\b(DM (?:me|us)?|sale|% ?off|giveaway|link in bio|live ?stream|trailer|black friday|cyber monday|webinar|bootcamp|highlights?|now live|project management software|cost management software|ProjectManager|social short|interview \d+|alcohol|gender based|screen|register now|election|trump|gaza|israel|iran|war|astronaut\w*|dating|holiday\w*)\b", re.I)
+
+# Stories come from Wikipedia, which allows reuse with credit. These lists are used first; categories follow, so the supply does not run out.
+WON = ["Whitey Basson", "Adrian Gore", "Aliko Dangote", "Madam C. J. Walker", "Koos Bekker", "Sol Kerzner", "Soichiro Honda", "Bethlehem Tilahun Alemu", "Mark Shuttleworth", "Sam Walton", "Tony Elumelu", "Ingvar Kamprad", "Anton Rupert", "Mo Ibrahim", "Anita Roddick",
+       "Chung Ju-yung", "Stephen Saad", "Reginald Lewis", "Dhirubhai Ambani", "Folorunso Alakija", "Colonel Sanders", "Allan Gray (investor)", "Konosuke Matsushita", "James Mwangi (accountant)", "Howard Schultz", "Phil Knight", "Basetsana Kumalo", "Jamsetji Tata", "Ole Kirk Christiansen",
+       "Manu Chandaria", "Estée Lauder (businesswoman)", "Mike Adenuga", "Richard Branson", "Akio Morita", "Oprah Winfrey", "Ashish Thakkar", "Milton S. Hershey", "Amancio Ortega", "Jack Ma", "Andrew Carnegie", "Daymond John", "Li Ka-shing", "Bridgette Radebe", "N. R. Narayana Murthy",
+       "Henry Ford", "Taddy Blecher", "Berry Gordy", "Azim Premji", "George Eastman", "John H. Johnson", "Zhang Ruimin", "Coco Chanel", "Chris Kirubi", "James Cash Penney", "Kiichiro Toyoda", "Levi Strauss", "Robert F. Smith (investor)", "Walt Disney", "Rapelang Rabana", "Jeff Bezos"]
+LOST = ["1time", "Enron scandal", "Blockbuster (retailer)", "Barings Bank", "Woolworths Group", "Nakumatt", "Webvan", "Lehman Brothers", "Saambou Bank", "Better Place (company)", "Swissair", "Edcon", "DeLorean Motor Company", "Thomas Cook Group", "Satyam scandal", "Polaroid Corporation",
+        "Stuttafords", "Pets.com", "Nortel", "Northern Rock", "Juicero", "Wirecard", "Circuit City", "Abraaj Group", "Commodore International", "BHS", "Mirror Trading International", "WorldCom", "Kingfisher Airlines", "Borders Group", "Solyndra", "Toys \"R\" Us", "HIH Insurance", "Greensill Capital",
+        "RadioShack", "Boo.com", "Olympus scandal", "Pan Am", "Fyre Festival", "Long-Term Capital Management", "Jawbone (company)", "Velvet Sky (airline)", "Ansett Australia", "Kozmo.com", "One.Tel", "Evergrande Group", "MF Global", "Hanjin Shipping", "Bed Bath & Beyond", "Fisker Automotive"]
+WON_CATS = ["South African company founders", "Nigerian company founders", "South African chief executives", "British company founders", "Indian company founders", "American company founders", "Kenyan businesspeople", "American technology company founders", "Women company founders", "Businesspeople in construction"]
+LOST_CATS = ["Companies that have filed for Chapter 7 bankruptcy", "Dot-com bubble", "Defunct airlines of South Africa", "Defunct retail companies of the United Kingdom", "Defunct online companies of the United States"]
+SKIP_PART = re.compile(r"^(personal life|references|see also|external links|awards|death|notes|bibliography|further reading|philanthropy|filmography|quotes|family|honou?rs|fleet|destinations|sources|legacy|in popular culture|politic\w*|discography|publications|works|citations|products|logos?|slogans?|gallery|wealth|net worth)\b", re.I)
+WON_SKIP = re.compile(r"^(recognition|awards?|education|television|film|marriage|activism|other|controvers\w*|criticism|views|hobbies|sports?|charit\w*|later life|media|documentar\w*|tributes?|adult|children|non-?fiction|fiction|books?|influence|controvers\w*)\b", re.I)
+TRADING = re.compile(r"\b(sales|sold|stores?|factor(?:y|ies)|compan\w+|business\w*|products?|customers?|market\w*|acqui\w+|invest\w*|found(?:ed|er)|shares?|profits?|loans?|brand\w*|manufactur\w*)\b", re.I)
+VOTES = re.compile(r"\b(election|re-?election|campaign|president|administration|donat\w+|democrat\w*|republican\w*)\b", re.I)
+LOSS = re.compile(r"bankrupt|collaps|liquidat|insolv|administration|ceased|defunct|shut down|closed|fraud|scandal|failed|failure", re.I)
+TROUBLE = re.compile(r"\b(convicted|sentenced|imprison\w*|fraud\w*|money laundering|murder\w*|bankrupt\w*|sexual\w*|corruption|arrested|embezzl\w*|politician|slave\w*|sanction\w*|indicted)\b", re.I)
+TRADE_WORDS = re.compile(r"\b(found(?:ed|er)|compan\w+|business\w*|started|launched|entrepreneur\w*)\b", re.I)
 
 
 def fetch(url, timeout=25):
@@ -167,10 +199,11 @@ def news(pool):
                 continue
             got += len(r)
             r = [{k: v for k, v in i.items() if k != "video"} for i in r if not SPORT.search(i["title"]) and (not flt or flt.search(i["title"]))
-                 and (s != "Google News" or SA_WORDS.search(i["title"]))]
+                 and (s != "Google News" or SA_WORDS.search(i["title"]) or sec == "investing" and (LOCAL.search(i["title"]) or LOCAL_PRESS.search(i["source"])))
+                 and not (sec == "investing" and (TIPS.search(i["title"]) or s == "Google News" and ELSEWHERE.search(i["title"])))]
             items += sorted(r, key=lambda i: i["date"], reverse=True)[:14]
         items = dedupe(items + old.get(sec, []))
-        cut = iso(NOW - timedelta(days=3))
+        cut = iso(NOW - timedelta(days=10 if sec == "investing" else 3))
         fresh = sorted((i for i in items if i["date"] >= cut), key=lambda i: i["date"], reverse=True)
         out[sec] = fresh[:40] or old.get(sec, [])[:10]
     return {"updated": iso(NOW), "sections": out} if got else None
@@ -261,14 +294,172 @@ def opportunities(pool):
     return {"updated": iso(NOW), "funding": fund[:60], "tenders": tend[:200]}
 
 
+def fortnight():
+    """Counts two-week periods from Monday 28 December 2026. The app uses the same count."""
+    days = int((NOW.timestamp() + 7200) // 86400)
+    return ((days - 4) // 7 - 2973) // 2 + 1
+
+
+def tiktok(job):
+    """Newest videos from a creator's public embed page, which TikTok offers for use on other sites."""
+    name, user = job
+    try:
+        page = fetch("https://www.tiktok.com/embed/@" + user).decode("utf-8", "replace")
+        out = []
+        for m in re.finditer(r'"id":"(\d{17,20})"', page):
+            d = re.search(r'"desc":"((?:[^"\\]|\\.)*)"', page[m.end():m.end() + 6000])
+            text = clean(json.loads('"' + d[1] + '"')) if d else ""
+            title = clean(re.sub(r"[#@]\S+", "", text), 90)
+            if len(title) > 15 and not PROMO.search(text) and TEACHES.search(title) and m[1] not in [o["id"] for o in out]:
+                out.append({"id": m[1], "title": title, "by": name, "user": user, "k": "tt"})
+        print(f"ok   {len(out):3}  TikTok {user}")
+        return out
+    except Exception as e:
+        print(f"FAIL TikTok {user}: {type(e).__name__} {e}")
+        return []
+
+
 def videos(pool):
-    jobs = [(n, "https://www.youtube.com/feeds/videos.xml?channel_id=" + c) for n, c in CHANNELS]
-    vids = []
-    for r in pool.map(try_feed, jobs):
-        ok = [i for i in r if re.fullmatch(r"[\w-]{11}", i["video"] or "") and "/shorts/" not in i["url"]]
-        vids += [{"id": i["video"], "title": i["title"], "by": i["source"], "date": i["date"]} for i in ok[:6]]
-    vids.sort(key=lambda v: v["date"], reverse=True)
-    return {"updated": iso(NOW), "videos": vids} if vids else None
+    old = previous("videos.json", {}).get("batches", [])
+    no = fortnight()
+    if old and old[0]["n"] >= no:
+        return None                                              # this fortnight's set is already there
+    used = {v["id"] for b in old for v in b["items"]} | set(re.findall(r'id: "([\w-]{11})"', (DATA.parent / "content" / "library.js").read_text("utf-8")))
+    per = []
+    for r in pool.map(try_feed, [(n, "https://www.youtube.com/feeds/videos.xml?channel_id=" + c) for n, c in CHANNELS]):
+        ok = [i for i in r if re.fullmatch(r"[\w-]{11}", i["video"] or "") and "/shorts/" not in i["url"] and i["video"] not in used and TEACHES.search(i["title"]) and not PROMO.search(i["title"]) and "#" not in i["title"]]
+        per.append([{"id": i["video"], "title": i["title"], "by": i["source"], "date": i["date"]} for i in ok])
+    # One from each channel in turn, starting at a different channel every time and always including South African ones.
+    k = no % len(per)
+    home = [p for p, (n, _) in zip(per, CHANNELS) if "SA" in n or "South Africa" in n]
+    turn = [p for p in home if p][:2] + [p for p in per[k:] + per[:k] if p not in home]
+    picks = dedupe([p[d] for d in range(3) for p in turn if len(p) > d])[:10]
+    short = [[v for v in r if v["id"] not in used] for r in pool.map(tiktok, TIKTOK)]
+    clips = dedupe([r[d] for d in range(4) for r in short if len(r) > d])[:8]
+    if len(picks) < 5:
+        print("Too few new videos, trying again at the next run")
+        return None
+    return {"batches": [{"n": no, "date": iso(NOW)[:10], "items": picks + clips}] + old}
+
+
+def wiki(**q):
+    q = {**q, "format": "json", "formatversion": 2, "maxlag": 5}
+    for wait in (0, 3, 8):
+        time.sleep(wait or .3)
+        try:
+            r = json.loads(fetch("https://en.wikipedia.org/w/api.php?" + urllib.parse.urlencode(q)))
+            if "error" not in r:
+                return r.get("query", {})
+        except Exception as e:
+            print("wiki", type(e).__name__, e)
+    raise ConnectionError("Wikipedia did not answer")              # an outage must not mark a story as unsuitable
+
+
+def shorten(text, n):
+    """Whole sentences up to about n characters."""
+    if len(text) <= n:
+        return text
+    cut = text[:n]
+    end = max(cut.rfind(". "), cut.rfind(".” "), cut.rfind('." '))
+    return cut[:end + 1].strip() if end > n * .3 else ""
+
+
+def story(title, won):
+    q = wiki(action="query", prop="extracts|description|info|pageprops", explaintext=1, exsectionformat="wiki", redirects=1, inprop="url", titles=title)
+    page = (q.get("pages") or [{}])[0]
+    text = re.sub(r"\{\\displaystyle[^\n]*|\[\d+\]", "", page.get("extract") or "")
+    if len(text) < 2200 or "disambiguation" in page.get("pageprops", {}):
+        return None
+    parts = re.split(r"^==+ *(.*?) *==+ *$", text, flags=re.M)
+    intro, secs = parts[0], list(zip(parts[1::2], parts[2::2]))
+    if won and (TROUBLE.search(intro) or not TRADE_WORDS.search(intro)) or not won and not LOSS.search(text):
+        return None
+    if won and len(TROUBLE.findall(text)) > 3:
+        return None
+    out, total = [], 0
+
+    def add(head, body, limit):
+        nonlocal total
+        ps = []
+        for p in (x.strip() for x in body.split("\n")):
+            p = re.sub(r"\s+", " ", re.sub(r"\s*\((?:listen|pronounced)[^)]*\)", "", p))
+            p = re.sub(r"\(\s*[;,]\s*", "(", p)
+            if len(p) < 60 or limit < 150 or p[-1] not in '.!?"”\'' or re.search(r"\b(hobbies|married)\b", p):
+                continue
+            p = shorten(p, limit)
+            if p:
+                ps.append(p)
+                limit -= len(p)
+        if ps:
+            out.append([head, ps])
+            total += sum(map(len, ps))
+
+    add("", intro, 900)
+    good = [(h, b) for h, b in secs if not SKIP_PART.match(h) and not (won and WON_SKIP.match(h)) and len(b.strip()) > 150]
+    good = [(h, b) for h, b in good if "ISBN" not in b and not re.search(r"\bBush\b", h) and (not won or re.match(r"(early|background|biograph)", h, re.I) or len(TRADING.findall(b)) >= 3 and len(TRADING.findall(b)) > len(VOTES.findall(b)))]
+    if not won:                                                   # make sure that the part about the failure is included
+        def weight(x):
+            return len(LOSS.findall(x[1])) + 8 * bool(LOSS.search(x[0]) or re.search(r"decline|downfall|demise|crisis|controvers|criticism|closure|problems|aftermath", x[0], re.I))
+        good.sort(key=weight, reverse=True)
+        keep = good[:4]
+        good = [x for x in secs if x in keep]
+    for h, b in good:
+        if total > 4200:
+            break
+        if not won:                                               # start a long section where the trouble starts
+            ps = [x for x in b.split("\n") if len(x) > 60]
+            first = next((i for i, x in enumerate(ps) if LOSS.search(x)), 0)
+            b = "\n".join(ps[max(0, first - 1):])
+        add(clean(h), b, 1000)
+    told = " ".join(p for h, ps in out for p in ps)
+    if total < 1500 or not won and len(LOSS.findall(told)) < 3:
+        return None
+    return {"k": "won" if won else "lost", "t": re.sub(r" \(.*\)$", "", page["title"]), "page": page["title"], "s": clean(page.get("description") or ("Founder" if won else "Company that failed"), 90), "url": page["fullurl"], "secs": out}
+
+
+def candidates(won, used, no):
+    listed = [t for t in (WON if won else LOST) if t not in used]
+    yield from listed
+    cats = WON_CATS if won else [f"Companies that filed for Chapter 11 bankruptcy in {y}" for y in range(NOW.year, 2008, -1)] + LOST_CATS
+    for n in range(8):
+        cat = cats[(no + n) % len(cats)]
+        letter = "ABCDEFGHJKLMNPRSTVW"[(no * 7 + n * 5) % 19]     # start somewhere else each time
+        got = wiki(action="query", list="categorymembers", cmtitle="Category:" + cat, cmlimit=60, cmnamespace=0, cmstartsortkeyprefix=letter).get("categorymembers", [])
+        yield from (x["title"] for x in got if x["title"] not in used and not x["title"].startswith("List of"))
+
+
+def stories():
+    index = previous("stories/index.json", {"batches": []})
+    no = fortnight()
+    if index["batches"] and index["batches"][0]["n"] >= no:
+        return
+    used = {i["page"] for b in index["batches"] for i in b["items"]} | set(index.get("skip", []))
+    sets, skip, deadline = [], list(index.get("skip", [])), time.monotonic() + 150
+    for won in (True, False):
+        found = []
+        for title in candidates(won, used, no):
+            if len(found) == 4 or time.monotonic() > deadline:
+                break
+            s = story(title, won)
+            if s and s["page"] not in used:
+                found.append(s)
+                used.add(s["page"])
+                if s["page"] != title:
+                    skip.append(title)
+            elif s is None:
+                skip.append(title)
+            used.add(title)
+        sets.append(found)
+    items = [s for pair in zip(*sets) for s in pair]
+    if len(items) < 6:
+        print("Too few stories, trying again at the next run")
+        return
+    (DATA / "stories").mkdir(exist_ok=True)
+    (DATA / "stories" / f"{no}.json").write_text(json.dumps({"items": items}, ensure_ascii=False), "utf-8")
+    index["batches"].insert(0, {"n": no, "date": iso(NOW)[:10], "items": [{k: i[k] for k in ("k", "t", "s", "page")} for i in items]})
+    index["skip"] = skip[-3000:]
+    (DATA / "stories" / "index.json").write_text(json.dumps(index, ensure_ascii=False), "utf-8")
+    print("stories:", ", ".join(i["t"] for i in items))
 
 
 def main():
@@ -278,12 +469,17 @@ def main():
         for name, fn in (("news.json", news), ("opportunities.json", opportunities), ("videos.json", videos)):
             result = fn(pool)
             if result is None:
-                failed.append(name)
+                if name != "videos.json":
+                    failed.append(name)
                 continue
             (DATA / name).write_text(json.dumps(result, ensure_ascii=False, indent=0), "utf-8")
+    try:
+        stories()
+    except Exception as e:                                        # stories must never stop the news
+        print("FAIL stories:", type(e).__name__, e)
     if failed:
         print("No data at all for:", ", ".join(failed))
-    return 1 if len(failed) == 3 else 0
+    return 1 if len(failed) == 2 else 0
 
 
 if __name__ == "__main__":
