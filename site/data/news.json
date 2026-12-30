@@ -1,7 +1,28 @@
 {
-"updated": "2026-12-30T10:39:12Z",
+"updated": "2026-12-30T20:24:27Z",
 "sections": {
 "saBusiness": [
+{
+"title": "Absa’s online stockbroking platform dead for days",
+"url": "https://www.moneyweb.co.za/news/companies-and-deals/absas-online-stockbroking-platform-still-dead/",
+"source": "Moneyweb",
+"date": "2026-12-30T13:22:41Z",
+"text": "Blames 'proactive' new measures to improve safety of systems and client data for the long delay."
+},
+{
+"title": "Investors eye space as the next leg of the AI build-out",
+"url": "https://techcentral.co.za/space-ai-infrastructure-investors/289927/",
+"source": "TechCentral",
+"date": "2026-12-30T12:52:21Z",
+"text": "Some see satellites as an extension of AI infrastructure, though orbital data centres remain commercially unproven."
+},
+{
+"title": "SA needs another R12.8bn for student funding",
+"url": "https://www.moneyweb.co.za/news/south-africa/sa-needs-another-r12-8bn-for-student-funding/",
+"source": "Moneyweb",
+"date": "2026-12-30T10:37:19Z",
+"text": "In addition to the R52.6bn already allocated for 2027 – minister."
+},
 {
 "title": "Appeal over: Novus must pay more for Mustek",
 "url": "https://techcentral.co.za/novus-mustek-offer-settlement-order/289921/",
@@ -260,35 +281,63 @@
 "source": "BusinessTech",
 "date": "2026-12-28T08:00:00Z",
 "text": "Well-known jobs and recruitment portal, CareerJunction, will permanently shut down on 31 December 2026."
-},
-{
-"title": "What the US chip export bill means for the rest of the world",
-"url": "https://techcentral.co.za/us-chip-export-bill-global-impact/289878/",
-"source": "TechCentral",
-"date": "2026-12-28T07:53:38Z",
-"text": "A US bill targeting China's AI ambitions will affect chips shipped to South African data centres."
-},
-{
-"title": "AI fear: Everyone’s a zealot but me",
-"url": "https://techcentral.co.za/ai-fear-everyones-a-zealot-but-me/289872/",
-"source": "TechCentral",
-"date": "2026-12-28T06:59:09Z",
-"text": "Accountability matters even if AI is only software. Jason Scott replies to Ivo Vegter on Pope Leo, dog bites and who pays when AI does harm."
-},
-{
-"title": "2026 Year in Review: Powering Communities and Celebrating Our “Switch & Win” Grand Prize Winner",
-"url": "https://businesstech.co.za/news/industry-news/889357/2026-year-in-review-powering-communities-and-celebrating-our-switch-win-grand-prize-winner/",
-"source": "BusinessTech",
-"date": "2026-12-28T06:39:42Z",
-"text": "As 2026 comes to a close, Citiq reflects on a transformative year marked by strategic growth, meaningful community upliftment, and direct support for…"
 }
 ],
 "saPolitics": [
 {
+"title": "US strikes on Cuba about ‘self-enrichment’, says ANC’s deputy secretary-general",
+"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTlUxbjlvTXk0YlRqQzgwTGxPY2ViakktSlcxakl4dGtpNVRuUWhPNkxlY25aQTNGTllWSncwOHRJbUxDdG5MODhueTdHb2NLTF9RUEdyVjBReThyZ0FTeFkzTFpNNTVFVkhZR1V2WFF2Znl2RVhMMVRtbzlkYURPcXJSX0c4dV9KeGpIVXFKUzBiS0VDZGhsTWxlZkQ0Q1Q1LXlrRzcwcHdHMDN4SGY0QWFESHlVMWF3WElQak4zSm1FRnc?oc=5",
+"source": "News24",
+"date": "2026-12-30T16:27:19Z",
+"text": ""
+},
+{
+"title": "South Africa’s ANC Enters 2027 Weakened at Home and Abroad",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOR1l6emdfLWRTeDFsUXZNZW5DZlpBd2pycnEwUExWX0lqOG9DYzM0dTZfTzdlRWxCRFdlQ1I0c3R4UVZUQ3hETF83MHczdkU5eWpqSDVKRmNwUUxRRVR4c0RrUVViUExnZ3ROSHEyd3E2dm5sS3NpeGNVdjFrYkxmckhYRQ?oc=5",
+"source": "World Politics Review",
+"date": "2026-12-30T14:39:06Z",
+"text": ""
+},
+{
+"title": "Government delivers building materials to Joe Slovo and Du Noon fire victims",
+"url": "https://www.sanews.gov.za/south-africa/government-delivers-building-materials-joe-slovo-and-du-noon-fire-victims",
+"source": "SAnews",
+"date": "2026-12-30T13:37:37Z",
+"text": "Government delivers building materials to Joe Slovo and Du Noon fire victims The Department of Human Settlements has provided temporary building…"
+},
+{
+"title": "Minister Chikunga urges South Africans to celebrate New Year responsibly",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMWhYZ1Y5QV90T2MxWUg3TW1JTk1hQ3BlSkhaRFNnUk1weV8tYWsyR2VhNHZqdzUxTjJZZHpheGRleEljZUVYRUlmR2N2c3RMYXJJZ19mNHh5c2tzam53Q1Q4UjhLQXhVUVdZQzF1ZHVKVWZETnc1d0VpaTBkSW9zVHJhNEQtZEQ5NUF5czdnSW5xajN4clNYcTE1dnNMdHlPUUFNTUh5ZUltZGpRUHZUYlZxWQ?oc=5",
+"source": "South African Daily",
+"date": "2026-12-30T13:28:00Z",
+"text": ""
+},
+{
+"title": "ANC KZN accuses MK Party councillor of spreading lies over eThekwini senior citizens’ vouchers",
+"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQUtjeTFKWEd1WTd6c2JjNHp2Ymwxb1Q4RkFaX0EybEtiUUx4U3BMNTR5U1dFdWU1RXNzWExtSC1RYnFWcE0zakp0OHkwUHFZZ0NLdjdLbXpNVlJKQUpvZ1VlejFKc3RvUXlnUzVJMlR0NWZadFBVZHFqZkVXdEVUSGE4OFV6M3U5VEstcm9CUm5GT1dtUkloaFhFeTVVY0pKM2lnb3dCMDl3bDRDNWthVlAtc0JOcDNZcGxvZ2ZJeWVQYW81Q3plcFA2WFFjUTNYY3NZ?oc=5",
+"source": "IOL",
+"date": "2026-12-30T11:10:45Z",
+"text": ""
+},
+{
+"title": "ANC accuses Mashaba of unlawfully appointing MMCs",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbHJVMHZhMElwY3k0OGd1UWhzWnZ2VVREUzZmeFNlR3ZEVzVaajc2Mmphc3F3ZndpX3ZOdnUtOVBYSnJYeFNoRFUxS0g4SjNyUU1kSUpQLUk3X09ZQ3lQbEtxUVk0WmtUOFNSTWlkMV83bmdhNnlEcFgzODdaNDNCcWNFZHVZR0NCNzlzbnZqZGJfWWpMQ1ZEZQ?oc=5",
+"source": "IOL",
+"date": "2026-12-30T11:02:35Z",
+"text": ""
+},
+{
 "title": "Seven landmark Constitutional Court judgments that shaped South Africa in 2026",
 "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUTNTekNuQ2tNaGhiZkpQS25GR2gwS3pZMi04U3Z4Smw3QlVTNjRjQnRqOW14Ui1taGszUDJuSG1Vd0FNU3JGV0ZhbFZhZGRWLVpEb0EyWEpab1FidGR4XzhndGZXd3dTOWdPQlZ0M0NSZ0EwY05fX190WDFUZHIzd1ZCMDViWElmNkZfSWs4WmlibGwxS2lKUHpwT3JfLTc0bXBRag?oc=5",
 "source": "newsnote",
-"date": "2026-12-30T10:01:26Z",
+"date": "2026-12-30T10:06:27Z",
+"text": ""
+},
+{
+"title": "De Kock: National Party bosses went spineless when the ANC took over",
+"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV3RfNjZqcXl5bmhZeTJjeE1JLWNEUWhjRC1jYlFTTGJNM0hyWG93WWtOc0RYVWFKcmlFTEVOdGllRU5aMm1OeW5Ma0I4M1VQSUFXRlB6SzVNSDR3TTRGeS1qNkwyUE5Nb3p4UTR4Umxud212QldKZGRCSmlDek1NeFdSRmpCMGNmVkRrQUhwdzRZbmdURW5EbmladFZPWlQ5VC1vZA?oc=5",
+"source": "IOL",
+"date": "2026-12-30T09:44:01Z",
 "text": ""
 },
 {
@@ -296,13 +345,6 @@
 "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOVMtbDJKZWdkQ2JaajNpcVhSVV9GTkNEbE8waGk5WUNvTnltcUpabEp2QXFUMjV2TlcxUUs4OXZoLXVDWFktcmdLSEJMZ3pCZDVZSkVPTTJBbTQyM3FkZzBoaWNzVzgxMXh1X2hxMEJ3b2xXekxLRkNLeVAxdXlsZkQzWUVTXzZIZE5DTnJPdjZZMWFiRnVJeHp1XzhDTGhsd09La19Eb1VoUnB4OWNwaU9TZVFiSk12TkNUX2MtOHI4R2p0V0tKNjhn?oc=5",
 "source": "IOL",
 "date": "2026-12-30T09:26:58Z",
-"text": ""
-},
-{
-"title": "De Kock: National Party bosses went spineless when the ANC took over",
-"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV3RfNjZqcXl5bmhZeTJjeE1JLWNEUWhjRC1jYlFTTGJNM0hyWG93WWtOc0RYVWFKcmlFTEVOdGllRU5aMm1OeW5Ma0I4M1VQSUFXRlB6SzVNSDR3TTRGeS1qNkwyUE5Nb3p4UTR4Umxud212QldKZGRCSmlDek1NeFdSRmpCMGNmVkRrQUhwdzRZbmdURW5EbmladFZPWlQ5VC1vZA?oc=5",
-"source": "IOL",
-"date": "2026-12-30T08:41:36Z",
 "text": ""
 },
 {
@@ -345,13 +387,6 @@
 "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2tiS1hYd2Y5bVR5dllsbFd4UmRvRnhjMWZsX3hZQWZnNUY5ZWpTZlZaendfeU5PdllKOFJKckpONlNpNDY5TVNicHd4dUhWQmUySXNDb1c0QUdhejVuVUIwQ1lrbjdBeXhKUC1JQkFtdFNFSTFjVzQtbGdZQzhRcGZWRGJmeDhrUXc3WUlvX0FoUjFzU011aENzQWJhdkJUdWc?oc=5",
 "source": "EWN",
 "date": "2026-12-30T03:56:42Z",
-"text": ""
-},
-{
-"title": "ANC KZN accuses MK Party councillor of spreading lies over eThekwini senior citizens’ vouchers",
-"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQUtjeTFKWEd1WTd6c2JjNHp2Ymwxb1Q4RkFaX0EybEtiUUx4U3BMNTR5U1dFdWU1RXNzWExtSC1RYnFWcE0zakp0OHkwUHFZZ0NLdjdLbXpNVlJKQUpvZ1VlejFKc3RvUXlnUzVJMlR0NWZadFBVZHFqZkVXdEVUSGE4OFV6M3U5VEstcm9CUm5GT1dtUkloaFhFeTVVY0pKM2lnb3dCMDl3bDRDNWthVlAtc0JOcDNZcGxvZ2ZJeWVQYW81Q3plcFA2WFFjUTNYY3NZ?oc=5",
-"source": "IOL",
-"date": "2026-12-30T02:55:41Z",
 "text": ""
 },
 {
@@ -528,57 +563,57 @@
 "source": "The News International",
 "date": "2026-12-28T10:24:00Z",
 "text": ""
-},
-{
-"title": "26% salary increase for ministers in South Africa",
-"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbG9yYVUxU2xkbVBuN2pPZnBTT0JvNlZkWlpTaUI1cS1PRVlkNHh6SmZXejRRTTBrdGFoVzJncUh4YlNMejE0ejBWVWxpdTY4eXc0U2ZsY29hczc4c2J1QjlORVNYVWNNeG1ESVBpZVFNN0trdE1odjNiZnFLZjY1dWY5bWRiS3B3ejN4ZWJyVUttOThzMnAxMi12ZER0ejVZ?oc=5",
-"source": "BusinessTech",
-"date": "2026-12-28T09:04:18Z",
-"text": ""
-},
-{
-"title": "In case you missed it: Mandela name won't save ANC | New Year petrol price squeeze | Graeme Smith under fire",
-"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB1VkN5X2ZMTS1qNlVoaS1ILU1CTnp3YlhWV1Rzc01aU0FST0cxaUxBY1otWGFwdjlQdWFXSTBOSnlHVURTQ3NNSFlmYi1qNFRDczdGQmYyemcwZUptZ0NnbUNGMFVlZUQ4THoyS0tHUFRIcFdmLWFIMy1n?oc=5",
-"source": "The Citizen",
-"date": "2026-12-27T18:03:16Z",
-"text": ""
-},
-{
-"title": "The ANC scored an own goal: Why strategic communication matters as the movement approaches its 115th anniversary",
-"url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1qSHdLT3YtZXlRaGlOdVozSkk4WkEwZ3lZSlRvRFM3MXFEeHVxNlhCTWZISTNXRDlEY2hN?oc=5",
-"source": "Howl.link",
-"date": "2026-12-27T16:04:20Z",
-"text": ""
-},
-{
-"title": "ANC mourns award-winning veteran journalist Russel Molefe",
-"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVWtNNEVWbWxFenhOeDkwQ1dlU19IUzFYc0JCUVpyMG83X2psSkRPZHVmRDZSNE1pRkhIM1B0LWlSZGM1TDlhUF9BQWtQNHVSQ1dyZTlvQ2tUem9mZmZOTEtWZ1BVb0FSeExmR3ZTaHFwNzdOMnVXeUt3ekRRVFRLVXlJbUpCODBQWDdjeU1QNzBQODA?oc=5",
-"source": "The Citizen",
-"date": "2026-12-27T12:57:16Z",
-"text": ""
-},
-{
-"title": "ANC mourns death of South African sprint star Clarence Munyai",
-"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSXJZc2RiNDFDUWx4Mmk2R0pPUFAzN1VjMWE4Y2wtN2ZwZGJMa1M2bEVWMmhsNFJIaU5ieXpIeENvd0c3bmFPYjhMQkYyQnl4bGlZTXV5TFRrbURNMWZNMERPRmVmSVFDdnViRUxjb2d5T2VzR2dPTDZ5S1hLOVJOa3hqS19xUW1GNnR1V2dDVE9KdWpFOTN2REVpN2dRVmhFN1E?oc=5",
-"source": "TaungDailyNews",
-"date": "2026-12-27T11:32:57Z",
-"text": ""
 }
 ],
 "worldBusiness": [
+{
+"title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+"url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+"source": "The Guardian",
+"date": "2026-12-30T17:57:32Z",
+"text": "Luca de Meo describes high spenders as ‘crazies’ in leaked video comments that send shares of owner Kering sliding The boss of Gucci is battling to…"
+},
+{
+"title": "Restaurant bankruptcies hit record high in 2026",
+"url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+"source": "CNBC",
+"date": "2026-12-30T17:39:28Z",
+"text": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData."
+},
+{
+"title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+"url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+"source": "BBC",
+"date": "2026-12-30T16:27:31Z",
+"text": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\"."
+},
+{
+"title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+"url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+"source": "BBC",
+"date": "2026-12-30T15:32:19Z",
+"text": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\"."
+},
+{
+"title": "Forget the corporate ladder: gen Zers are building careers through content creation",
+"url": "https://www.theguardian.com/media/2026/dec/30/gen-z-jobs-influencers-content-creators",
+"source": "The Guardian",
+"date": "2026-12-30T11:00:18Z",
+"text": "As entry-level jobs become harder to find, young people are using their online followings to attract clients and bypass the traditional career path…"
+},
+{
+"title": "Google says cutting-edge AI code stolen in Christmas hack",
+"url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+"source": "BBC",
+"date": "2026-12-30T10:47:35Z",
+"text": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
+},
 {
 "title": "Young people have 'important part' in politics",
 "url": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko?at_medium=RSS&at_campaign=rss",
 "source": "BBC",
 "date": "2026-12-30T06:38:21Z",
 "text": "Young politicians across the Channel Islands say they want to bring a younger voice into politics."
-},
-{
-"title": "Google says cutting-edge AI code stolen in Christmas hack",
-"url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-"source": "BBC",
-"date": "2026-12-30T03:43:45Z",
-"text": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
 },
 {
 "title": "India's biggest corporate feuds that went public in 2026",
@@ -593,6 +628,20 @@
 "source": "BBC",
 "date": "2026-12-30T01:03:49Z",
 "text": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?"
+},
+{
+"title": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
+"url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+"source": "The Guardian",
+"date": "2026-12-29T21:59:52Z",
+"text": "President rebuked over service giving firms access to market-moving information sooner than general public Donald Trump is probably violating the…"
+},
+{
+"title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+"url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+"source": "The Guardian",
+"date": "2026-12-29T17:50:11Z",
+"text": "Gemini 4 Hydrogen and 4 Carbon targeted in hack involving ‘employee credential’, Alphabet-owned company says Google has said hackers have obtained…"
 },
 {
 "title": "Discount retailer Poundstretcher on brink of administration",
@@ -796,58 +845,149 @@
 "source": "The Guardian",
 "date": "2026-12-28T15:00:23Z",
 "text": "People in Ashton-in-Makerfield, Greater Manchester, reflect on being represented by the new prime minister A year ago, the market town of…"
-},
-{
-"title": "Gianni Infantino pledges to detail costs of scrapped Fifa Forward Enterprise plans",
-"url": "https://www.theguardian.com/football/2026/dec/28/gianni-infantino-pledges-detail-costs-scrapped-fifa-forward-enterprise-plans",
-"source": "The Guardian",
-"date": "2026-12-28T15:00:22Z",
-"text": "Fifa president says he will reveal expenses in March Infantino also plans to detail costs of related court cases Gianni Infantino has pledged to…"
-},
-{
-"title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
-"url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
-"source": "The Guardian",
-"date": "2026-12-28T14:35:19Z",
-"text": "Scrutiny intensifies after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Singapore has brought charges against…"
-},
-{
-"title": "Bayer to resume scheme giving UK patients early access to cancer drugs",
-"url": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
-"source": "The Guardian",
-"date": "2026-12-28T14:22:56Z",
-"text": "Moves follows Treasury decision to lift tax on free ‘innovative treatments’, as UK seeks pharma investment The drug company Bayer has said it will…"
-},
-{
-"title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
-"url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
-"source": "The Guardian",
-"date": "2026-12-28T14:15:21Z",
-"text": "Conditions were ostensibly great for the cryptocurrency, and yet it lost almost half of its value in dollar terms Financial conditions, you might…"
-},
-{
-"title": "Black Box: The Chatbots | Spirals | Episode 1",
-"url": "https://www.theguardian.com/technology/video/2026/dec/28/black-box-the-chatbots-spirals-episode-1",
-"source": "The Guardian",
-"date": "2026-12-28T14:00:23Z",
-"text": "Across the world, hundreds of people have come to believe they have made extraordinary scientific discoveries with AI chatbots such as ChatGPT…"
-},
-{
-"title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
-"url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
-"source": "CNBC",
-"date": "2026-12-28T13:00:41Z",
-"text": "President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries."
-},
-{
-"title": "Steel industry calls on UK government for £2.5bn promised investment",
-"url": "https://www.theguardian.com/business/2026/dec/28/steel-industry-government-promised-investment",
-"source": "The Guardian",
-"date": "2026-12-28T12:57:48Z",
-"text": "Money was set aside when Labour came to power to help sector decarbonise and compete on global market The British steel industry has called for the…"
 }
 ],
 "worldPolitics": [
+{
+"title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
+"url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+"source": "The Guardian",
+"date": "2026-12-30T19:55:55Z",
+"text": "Bruno Rodriguez says US government ‘convened meeting at Mar-a-Lago with sole aim of imposing or buying complicity of certain governments’ Images of…"
+},
+{
+"title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+"url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+"source": "The Guardian",
+"date": "2026-12-30T19:22:49Z",
+"text": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US Cuba crisis – latest updates Cuba’s leaders…"
+},
+{
+"title": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
+"source": "Al Jazeera",
+"date": "2026-12-30T19:21:54Z",
+"text": "Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict."
+},
+{
+"title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+"url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+"source": "BBC",
+"date": "2026-12-30T19:17:46Z",
+"text": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience."
+},
+{
+"title": "Trump says the US made billions in Venezuela. Is Cuba next?",
+"url": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
+"source": "Al Jazeera",
+"date": "2026-12-30T18:56:01Z",
+"text": "Havana's state-owned cobalt and nickel reserves are among the resources Trump could target for investment."
+},
+{
+"title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+"url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+"source": "BBC",
+"date": "2026-12-30T18:49:24Z",
+"text": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base."
+},
+{
+"title": "Ukrainians hope for respite ahead of new year ceasefire",
+"url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+"source": "BBC",
+"date": "2026-12-30T18:33:47Z",
+"text": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year."
+},
+{
+"title": "Badenoch and Farage criticised for silence over US attack on Cuba",
+"url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
+"source": "The Guardian",
+"date": "2026-12-30T18:30:32Z",
+"text": "Tory and Reform leaders accused of being ‘remarkably relaxed’ about violation of national sovereignty US attack on Cuba – latest updates Kemi…"
+},
+{
+"title": "Trump designates site of Tulsa race massacre as a national monument",
+"url": "https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument",
+"source": "The Guardian",
+"date": "2026-12-30T18:24:29Z",
+"text": "Location under federal protection after 1921 attack on Greenwood’s Black Wall Street, one of worst racial violence outbreaks in US Donald Trump has…"
+},
+{
+"title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+"url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+"source": "BBC",
+"date": "2026-12-30T17:46:28Z",
+"text": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out."
+},
+{
+"title": "Spain’s king nominates right-wing leader to face parliamentary PM vote",
+"url": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss",
+"source": "Al Jazeera",
+"date": "2026-12-30T17:42:11Z",
+"text": "The leader of the far-right Vox party has pledged its full support for the right-wing People’s Party's candidate."
+},
+{
+"title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
+"url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
+"source": "Al Jazeera",
+"date": "2026-12-30T16:57:55Z",
+"text": "Experts say images shared by Washington of drones it targeted do not have major offensive capabilities."
+},
+{
+"title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
+"url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
+"source": "The Guardian",
+"date": "2026-12-30T16:48:18Z",
+"text": "However, US president said his patience with Cuba is ‘not unlimited’ as secretary of state refused to divulge details of discussions Donald Trump…"
+},
+{
+"title": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
+"url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+"source": "The Guardian",
+"date": "2026-12-30T16:02:46Z",
+"text": "Attacks came as US president said fresh call with Russian counterpart had left him with ‘strong feeling’ that Moscow wanted to end war Russia has…"
+},
+{
+"title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
+"source": "Al Jazeera",
+"date": "2026-12-30T15:31:35Z",
+"text": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv."
+},
+{
+"title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
+"url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
+"source": "Al Jazeera",
+"date": "2026-12-30T15:25:56Z",
+"text": "Sudan's foreign minister told Al Jazeera that they have 'neutralised' the group that attacked its border with Ethiopia."
+},
+{
+"title": "Germany questions legality of US strikes on Cuba",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
+"source": "Al Jazeera",
+"date": "2026-12-30T15:02:12Z",
+"text": "Germany has said the US strikes on Cuba have no basis in international law."
+},
+{
+"title": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
+"url": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
+"source": "Al Jazeera",
+"date": "2026-12-30T14:26:40Z",
+"text": "After nearly two years of tariffs, none of the stated goals of more manufacturing, jobs and tax revenue have come true."
+},
+{
+"title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
+"url": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
+"source": "The Guardian",
+"date": "2026-12-30T14:00:25Z",
+"text": "Attorney general Michelle Rowland tries to convince creative industry that Labor’s plans will be ‘AI the Australian way’ Get our breaking news email…"
+},
+{
+"title": "What reasons are US leaders giving for Cuba strikes?",
+"url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+"source": "BBC",
+"date": "2026-12-30T11:43:44Z",
+"text": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched."
+},
 {
 "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
 "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
@@ -987,146 +1127,6 @@
 "source": "The Guardian",
 "date": "2026-12-30T00:19:55Z",
 "text": "This blog is now closed. See our full reports: US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images…"
-},
-{
-"title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
-"url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
-"source": "The Guardian",
-"date": "2026-12-29T21:59:52Z",
-"text": "President rebuked over service giving firms access to market-moving information sooner than general public Donald Trump is likely violating the…"
-},
-{
-"title": "Cubans tell of anxiety and fears over what could follow US strikes",
-"url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-"source": "BBC",
-"date": "2026-12-29T21:34:32Z",
-"text": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next."
-},
-{
-"title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
-"url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-"source": "The Guardian",
-"date": "2026-12-29T20:44:33Z",
-"text": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Full report…"
-},
-{
-"title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-"url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-"source": "BBC",
-"date": "2026-12-29T20:40:58Z",
-"text": "UN Secretary General António Guterres accused the US of breaching international law with the strike."
-},
-{
-"title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
-"url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
-"source": "The Guardian",
-"date": "2026-12-29T20:16:21Z",
-"text": "‘Resolute’ Democrats have several options at their disposal once they take control of both chambers of Congress The Trump administration ’s military…"
-},
-{
-"title": "‘Hands off Cuba’: Protests continue over US air strikes",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
-"source": "Al Jazeera",
-"date": "2026-12-29T20:01:36Z",
-"text": "From Japan to Canada, protesters have rallied against US air strikes on Cuba."
-},
-{
-"title": "MSF suspends South Sudan clinics after staff attacks",
-"url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
-"source": "Al Jazeera",
-"date": "2026-12-29T20:01:23Z",
-"text": "MSF suspends operations at two clinics in South Sudan after staff faced armed threats and harassment."
-},
-{
-"title": "UN Security Council members spar over US strike on Cuba, international law",
-"url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
-"source": "Al Jazeera",
-"date": "2026-12-29T19:15:05Z",
-"text": "China and Russia were among members warning that the US was destabilising the international order with the Cuba attack."
-},
-{
-"title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
-"url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-"source": "The Guardian",
-"date": "2026-12-29T18:57:39Z",
-"text": "PM stops short of condemning US attack, a move one former ambassador said could trigger ‘vindictive’ response US attack on Cuba – live updates Could…"
-},
-{
-"title": "Top conservative personalities criticize ‘lack of clarity’ in Trump’s Cuba strikes",
-"url": "https://www.theguardian.com/us-news/2026/dec/29/us-cuba-strikes-conservative-media-response",
-"source": "The Guardian",
-"date": "2026-12-29T18:55:49Z",
-"text": "Ben Shapiro and Steve Bannon question US military action, though Fox News conservatives remain supportive US attack on Cuba – latest updates…"
-},
-{
-"title": "US envoy likens Cuba to Houthis at emergency UN meeting",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
-"source": "Al Jazeera",
-"date": "2026-12-29T18:52:52Z",
-"text": "US envoy Mike Waltz defended President Donald Trump’s order for strikes on Cuba at the UN Security Council."
-},
-{
-"title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
-"url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
-"source": "Al Jazeera",
-"date": "2026-12-29T18:51:11Z",
-"text": "Protests erupt across Bangladesh as Sheikh Hasina pledges another attempt to return despite facing a death sentence."
-},
-{
-"title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
-"url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
-"source": "Al Jazeera",
-"date": "2026-12-29T18:01:22Z",
-"text": "The statement, signed by each country's top diplomat, signals deepening ties amid growing global uncertainty."
-},
-{
-"title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
-"url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
-"source": "Al Jazeera",
-"date": "2026-12-29T17:43:02Z",
-"text": "Burnham questions evidence to justify US strike as Russia and China stand firmly with their ally in Havana."
-},
-{
-"title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
-"url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
-"source": "The Guardian",
-"date": "2026-12-29T17:22:00Z",
-"text": "An analytics firm said 61 new accounts placed bets worth $17,000 on US strike, raising concerns about insider trading Dozens of newly created…"
-},
-{
-"title": "Why has Trump accused Cuba of funding Black Lives Matter?",
-"url": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss",
-"source": "Al Jazeera",
-"date": "2026-12-29T17:04:51Z",
-"text": "The allegations hark back to Cold War-era accusations linking civil rights groups to communist influence, analysts say."
-},
-{
-"title": "New AI tool spots heart inflammation years before it can cause heart attack",
-"url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
-"source": "The Guardian",
-"date": "2026-12-29T17:00:03Z",
-"text": "Exclusive: Breakthrough technology using low-radiation CT heart scans used to measure calcium score could be ‘game-changer’ Scientists have developed…"
-},
-{
-"title": "Trump administration asks supreme court to allow overhaul of $4bn homelessness program",
-"url": "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
-"source": "The Guardian",
-"date": "2026-12-29T16:59:41Z",
-"text": "Lower court had earlier denied housing department’s push to reassign funds within the ‘Continuum of Care’ program The Trump administration is asking…"
-},
-{
-"title": "Why is Trump doubling down on the Monroe Doctrine now?",
-"url": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
-"source": "Al Jazeera",
-"date": "2026-12-29T16:47:17Z",
-"text": "Trump imposed the presidential policy in justifying US strikes on Cuba."
-},
-{
-"title": "Russian attack on Ukraine kills three people",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
-"source": "Al Jazeera",
-"date": "2026-12-29T16:44:59Z",
-"text": "At least three people were killed and four injured in Russian attacks on Ukraine's Zaporizhzhia Tuesday morning."
 }
 ],
 "investing": [
@@ -1159,6 +1159,13 @@
 "text": "Sports helped drive prediction market growth in 2026. Here’s what courts and Congress may do next."
 },
 {
+"title": "Purple Group shares drop 10.63% with EasyEquities clients still locked out after six days",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN2lpNkx2UGtTMUNKNWZYRXcwNkFHbmctTnpLU1VmVkN1T3Q4bkpUV0lpOXNkd0pQYmg2czFtaUpUVUhaVGRxRUEtRW9Bc1d0QV9kcUlHVXliRFJjcXdHalpPVjB6SXFwaFZjdDdseDBZSW15NHNUMm1neDludGVRQjVtaUJnOFVQcmJsY19ISjkxTnpiWjBXZV9PdnhIWG8ySTlLa0lObHNIUQ?oc=5",
+"source": "IOL",
+"date": "2026-12-29T08:00:00Z",
+"text": ""
+},
+{
 "title": "Global equity markets hit $157.8 trillion with Wall Street leading the race",
 "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMkZScVloMUUyT2hhdGhFUldVWnJKSTlwYmJpVGE4TWd5YlRpMnphXzIwT1VhZ3dDaTRjT1BRVEp4aUxHRFlkRTNNQ3dFX0dXRlRVM1VZNmpUdzl5VERwZUYyMkVsQ0JwOFA0WGJFZDA3bnNJMmpTekd5QUdaS1pXYXd4QkVpX0hlRGVfQzItVHk1UFNEUEpsWl9idi1scnRZcVlWU291YWtDR2hVZ1htMUFvY09PYzVSZVVGUjdDSHJKN1JoblE?oc=5",
 "source": "IOL",
@@ -1185,6 +1192,41 @@
 "source": "BusinessTech",
 "date": "2026-12-28T10:27:54Z",
 "text": "The rand weakened to R17.85 per dollar on Monday (28 December) after 'precision strikes' against Cuba by the United States sent investors into haven…"
+},
+{
+"title": "Sasol (JSE:SOL) - Stock Analysis",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1EUHRMaHBFeF9GQi1PSk9IcnByVEwxaUlxcFdES1N2eWpKZmc1dEFGYnFnNzhfYldCZG5UMjR1NzRzaHRtTHRVWUZmWDZXX3k2SlVSSjAtcTJCY2VpMHlZUGl2N3JzOVVScEtkRUtGQQ?oc=5",
+"source": "Simply Wall St",
+"date": "2026-12-28T08:00:00Z",
+"text": ""
+},
+{
+"title": "Discovery (JSE:DSY) - Stock Analysis",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53eGliRHJnM0VqRUdfQWwzY3VXNk4wZjl1akpRbnFkc1g3eEl2S3I4SzI1ZzRxa182MThGWjEwazltZHViZXpjWnRUazNVMjNZTHRkQ0xJWHRjN25vdnhFRXpWS0pvSXIyUFNJVnE0LXY0WFoy?oc=5",
+"source": "Simply Wall St",
+"date": "2026-12-28T08:00:00Z",
+"text": ""
+},
+{
+"title": "Pepkor Holdings (JSE:PPH) - Stock Analysis",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1NNHBGVW9GR3J3RFZMSnVDTUVfalFGRzd6YU9yTXRDTkJ6NTNIb1BaczF6cUdfN1M0cTloV1hnakJMOEdQUUpNZG5nRnZVTFMxMnFZTVAzSXJOeWRGVkRZT2M5TFlQbmRMbVdPNzhaNUVKUVhvS1V0Sw?oc=5",
+"source": "Simply Wall St",
+"date": "2026-12-28T08:00:00Z",
+"text": ""
+},
+{
+"title": "Aveng (JSE:AEG) - Stock Analysis",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yZUhmejlfOHc3cGVxdkZ3Y183eVJwVGQ1TmxpV1N1bGRUcXRwUHBGeUMzU0dJUmx3S2hzQzJUSFFKc0JMa3g0aDktcWZFNDZLZk4zMWNHNGJoSHRHeVhmYkFHaFZpVS1Ec2w5dVNHTnppaHZf?oc=5",
+"source": "Simply Wall St",
+"date": "2026-12-28T08:00:00Z",
+"text": ""
+},
+{
+"title": "Transpaco (JSE:TPC) - Stock Analysis",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94bGszMGNGYjJnZHNsbTlOb0VpSTF3SGxEbGotS2IxMHpuZVNyS1JVME1JMURvNmRjZ21uVTJsbzFoaUJPTW1zeFU4RWcwakR6ekxjRXBJakc3ZWJmOVBoMU1XemRwUU1CTDMzOEg4N1JJN3ZI?oc=5",
+"source": "Simply Wall St",
+"date": "2026-12-28T08:00:00Z",
+"text": ""
 },
 {
 "title": "Coronation targets undervalued stocks amid AI market surge",
@@ -1236,13 +1278,6 @@
 "text": ""
 },
 {
-"title": "SPAR Group (JSE:SPP) - Stock Analysis",
-"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY29kWk1NYV9hbHM3cVFYenVNbF9vM1RVWnpUNUxnM1lESmlXVHFLYVFRcFQ4U01Wa1FQOUFxMG03Y2hTZ3U3UGRBaXRyTktzMkZQRl9TTUxhYnBKTEdzZ3c4T1NGaGxxMEhwOGJGcnZxdmQ3cTBDSE1FM1hSSEZQOHJn?oc=5",
-"source": "Simply Wall St",
-"date": "2026-12-27T08:00:00Z",
-"text": ""
-},
-{
 "title": "Libstar Holdings (JSE:LBR) - Stock Analysis",
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaV9KeGlLYjhlOFdfMm51Z0tNWjdPek92YUVpem9Udi1yWE96SkV5Q3NQNzlnUEJ2T2l1cTljYWNuRVNxUzdJaHBZM3NFVTdIckdfNG5iQ1lmV3Y1UGV0ZEhvNy1aeDdUbTB2cDNWOW5TaG16M0RYcHJBakNRYlE5aHZ4amxyUDNZT0N5MXdB?oc=5",
 "source": "Simply Wall St",
@@ -1252,6 +1287,13 @@
 {
 "title": "PPC (JSE:PPC) - Stock Analysis",
 "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UQ0k5REJEN3pQbXBqTkhZaGdPWEgzRkczbkg5Sm9pWHFha2gwUElaNDNzck9KbkQyeEdzTGpZblRobHB1bld3YnZ0T3Fla3kxNm5wRU5OQUcydkJRQjZMa2x3NHF6aWxLTjMydg?oc=5",
+"source": "Simply Wall St",
+"date": "2026-12-27T08:00:00Z",
+"text": ""
+},
+{
+"title": "SPAR Group (JSE:SPP) - Stock Analysis",
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY29kWk1NYV9hbHM3cVFYenVNbF9vM1RVWnpUNUxnM1lESmlXVHFLYVFRcFQ4U01Wa1FQOUFxMG03Y2hTZ3U3UGRBaXRyTktzMkZQRl9TTUxhYnBKTEdzZ3c4T1NGaGxxMEhwOGJGcnZxdmQ3cTBDSE1FM1hSSEZQOHJn?oc=5",
 "source": "Simply Wall St",
 "date": "2026-12-27T08:00:00Z",
 "text": ""
@@ -1290,13 +1332,6 @@
 "source": "Daily Investor",
 "date": "2026-12-24T14:00:00Z",
 "text": ""
-},
-{
-"title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
-"url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
-"source": "CNBC",
-"date": "2026-12-20T12:45:45Z",
-"text": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps."
 }
 ]
 }
