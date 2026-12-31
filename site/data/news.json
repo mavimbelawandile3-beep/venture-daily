@@ -1,7 +1,84 @@
 {
-"updated": "2026-12-30T20:24:27Z",
+"updated": "2026-12-31T10:44:28Z",
 "sections": {
 "saBusiness": [
+{
+"title": "Absa says stockbroking outage not a response to cyberattack",
+"url": "https://techcentral.co.za/absa-stockbroking-outage-back-online/289946/",
+"source": "TechCentral",
+"date": "2026-12-31T09:36:48Z",
+"text": "The bank blames precautionary security measures, and says no client data or holdings were compromised."
+},
+{
+"title": "Gold set for worst year since 2013 as war and rate hikes bite",
+"url": "https://www.moneyweb.co.za/news/markets/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite/",
+"source": "Moneyweb",
+"date": "2026-12-31T09:18:00Z",
+"text": "Spot gold is down nearly 18% since January; the dollar, bond yields and inflation-fighting policy have reversed forces behind its multiyear rally."
+},
+{
+"title": "A practical year-end checklist for your career",
+"url": "https://www.moneyweb.co.za/moneyweb-opinion/soapbox/a-practical-year-end-checklist-for-your-career/",
+"source": "Moneyweb",
+"date": "2026-12-31T09:10:41Z",
+"text": "Recruiters can filter candidates by profile freshness and completeness, so add recent achievements, skills and salary information."
+},
+{
+"title": "Bitcoin tops $51 000 amid signs of consensus on quantum security",
+"url": "https://www.moneyweb.co.za/news-fast-news/bitcoin-tops-51000-amid-signs-of-consensus-on-quantum-security/",
+"source": "Moneyweb",
+"date": "2026-12-31T09:04:26Z",
+"text": "The Waystone proposal will allow Bitcoin’s current secp256k1 signature standard, but developers have set no activation date."
+},
+{
+"title": "Trump strips South Africa of Agoa duty-free access",
+"url": "https://www.moneyweb.co.za/news/economy/trump-strips-south-africa-of-agoa-duty-free-access/",
+"source": "Moneyweb",
+"date": "2026-12-31T08:48:54Z",
+"text": "The revocation takes effect on Friday."
+},
+{
+"title": "NSA finally names the ciphers most at risk from AI",
+"url": "https://techcentral.co.za/nsa-vulnerable-encryption-algorithms-p-256/289941/",
+"source": "TechCentral",
+"date": "2026-12-31T08:33:10Z",
+"text": "P-256 helps to secure much of the web. The NSA now wants organisations to abandon it."
+},
+{
+"title": "Dollar strength drives down rand to R18 mark at year end",
+"url": "https://www.moneyweb.co.za/news/south-africa/dollar-strength-drives-down-rand-to-r18-mark-at-year-end/",
+"source": "Moneyweb",
+"date": "2026-12-31T07:37:32Z",
+"text": "SA currency has weakened around 9% in 2026."
+},
+{
+"title": "Tribunal approves Capitec’s Walletdoc acquisition, with conditions",
+"url": "https://techcentral.co.za/capitec-walletdoc-competition-tribunal-approval/289936/",
+"source": "TechCentral",
+"date": "2026-12-31T06:55:04Z",
+"text": "Capitec can buy payments fintech Walletdoc, a competitor to other providers that use Capitec Pay."
+},
+{
+"title": "South African boards must plan succession around future skills",
+"url": "https://www.moneyweb.co.za/moneyweb-opinion/soapbox/south-african-boards-must-plan-succession-around-future-skills/",
+"source": "Moneyweb",
+"date": "2026-12-31T02:05:50Z",
+"text": "Boards should identify the capabilities they will need over the next five to 10 years, rather than focus only on who will leave and when."
+},
+{
+"title": "Coastal expansion: Leroy Merlin to open Cape Town store in Woodstock",
+"url": "https://www.moneyweb.co.za/news/companies-and-deals/coastal-expansion-leroy-merlin-to-open-cape-town-store-in-woodstock/",
+"source": "Moneyweb",
+"date": "2026-12-31T01:07:51Z",
+"text": "The new store in the Mother City will open in 2027 as part of a broader retail development on a prime but derelict site owned by Prasa, and follows…"
+},
+{
+"title": "Anchor Capital’s 2026 mid-cap picks struggled to win investors",
+"url": "https://www.moneyweb.co.za/investing/equities/anchor-capitals-2026-mid-cap-picks-struggled-to-win-investors/",
+"source": "Moneyweb",
+"date": "2026-12-30T22:03:03Z",
+"text": "Optasia, Blu Label and KAL Group’s investment theses largely played out operationally, but the shares attracted little meaningful investor interest."
+},
 {
 "title": "Absa’s online stockbroking platform dead for days",
 "url": "https://www.moneyweb.co.za/news/companies-and-deals/absas-online-stockbroking-platform-still-dead/",
@@ -204,86 +281,128 @@
 "source": "Moneyweb",
 "date": "2026-12-29T01:03:52Z",
 "text": "For generations, families along the False Bay coastline have relied on trek net fishing. But catches are shrinking"
-},
-{
-"title": "SA companies need a manual Plan B for disaster recovery",
-"url": "https://www.moneyweb.co.za/news/companies-and-deals/sa-companies-need-a-manual-plan-b-for-disaster-recovery/",
-"source": "Moneyweb",
-"date": "2026-12-29T01:03:02Z",
-"text": "Backups and a second data site are not enough if the systems themselves fail or an attack remains unresolved, says RubiBlue CEO Chris Ogden."
-},
-{
-"title": "Australia is hunting for South Africans with these skills, offering healthcare, education benefits, and permanent residency",
-"url": "https://businesstech.co.za/news/business/887946/australia-is-hunting-for-south-africans-with-these-skills-offering-healthcare-education-benefits-and-permanent-residency/",
-"source": "BusinessTech",
-"date": "2026-12-28T15:00:00Z",
-"text": "Australia has a high demand for South African professionals across healthcare, engineering, IT, and more."
-},
-{
-"title": "The highest-paid CEO in South Africa, who made R4.9 million a day making decisions for the world’s biggest beer brewer",
-"url": "https://businesstech.co.za/news/business/888004/the-highest-paid-ceo-in-south-africa-who-made-r4-9-million-a-day-making-decisions-for-the-worlds-biggest-beer-brewer/",
-"source": "BusinessTech",
-"date": "2026-12-28T14:00:00Z",
-"text": "Michel Doukeris, the CEO of the biggest beer brewer in the world was the highest-paid executive on the JSE Top 40."
-},
-{
-"title": "South African payload flies 26km high on Indian balloon",
-"url": "https://techcentral.co.za/mura-space-balloon-south-african-payload/289890/",
-"source": "TechCentral",
-"date": "2026-12-28T12:35:21Z",
-"text": "Mura Space is pitching high-altitude balloons to African researchers as a cheaper alternative to using satellites."
-},
-{
-"title": "8 international companies that officially called it quits in South Africa in 2026",
-"url": "https://businesstech.co.za/news/business-opinion/888444/at-least-8-international-companies-officially-called-it-quits-in-south-africa-in-2026/",
-"source": "BusinessTech",
-"date": "2026-12-28T12:00:00Z",
-"text": "At least eight international companies have waved goodbye to South Africa in 2026."
-},
-{
-"title": "Rand takes a hit as the United States launches attacks on Cuba",
-"url": "https://businesstech.co.za/news/finance/889416/rand-takes-a-hit-as-the-united-states-launches-attacks-on-cuba/",
-"source": "BusinessTech",
-"date": "2026-12-28T10:27:54Z",
-"text": "The rand weakened to R17.85 per dollar on Monday (28 December) after 'precision strikes' against Cuba by the United States sent investors into haven…"
-},
-{
-"title": "MTN Nigeria cleared to take over Mafab’s 5G spectrum",
-"url": "https://techcentral.co.za/mtn-nigeria-spectrum-mafab-5g/289887/",
-"source": "TechCentral",
-"date": "2026-12-28T09:47:06Z",
-"text": "The ₦754-billion deal double's MTN Nigeria's allocation of prime 5G spectrum for its broadband push."
-},
-{
-"title": "US launches ‘precision strike’ on sites in Cuba",
-"url": "https://www.moneyweb.co.za/news/economy/us-launches-precision-strike-on-sites-in-cuba/",
-"source": "Moneyweb",
-"date": "2026-12-28T09:28:32Z",
-"text": "Trump says the action was ‘completely successful’ and ‘all offensive weapons’ have been eliminated and destroyed."
-},
-{
-"title": "Christmas hack roundup: 16 incidents reported in 11 countries",
-"url": "https://techcentral.co.za/christmas-hack-roundup/289881/",
-"source": "TechCentral",
-"date": "2026-12-28T09:17:57Z",
-"text": "Money, card details and military documents were taken or leaked in attacks reported since 24 December."
-},
-{
-"title": "26% salary increase for ministers in South Africa",
-"url": "https://businesstech.co.za/news/government/889022/26-salary-increase-for-ministers-in-south-africa/",
-"source": "BusinessTech",
-"date": "2026-12-28T09:00:00Z",
-"text": "Since 2016, the average annual consumer price inflation has increased by over 50% cumulatively."
-},
-{
-"title": "Popular company permanently shutting down in South Africa after 30 years",
-"url": "https://businesstech.co.za/news/business/889397/popular-company-shutting-down-in-south-africa-after-30-years/",
-"source": "BusinessTech",
-"date": "2026-12-28T08:00:00Z",
-"text": "Well-known jobs and recruitment portal, CareerJunction, will permanently shut down on 31 December 2026."
 }
 ],
 "saPolitics": [
+{
+"title": "PEOPLE OF THE YEAR 2026: Readers’ Wildcard Winner: IEC",
+"url": "https://www.dailymaverick.co.za/article/2026-12-31-readers-wildcard-winner-iec/",
+"source": "Daily Maverick",
+"date": "2026-12-31T10:44:28Z",
+"text": "South Africa’s election officials delivered a largely smooth, peaceful vote across thousands of stations, despite long hours, difficult conditions…"
+},
+{
+"title": "An Open Letter to the ANC: Why Is American Aggression Condemned but Russian Aggression Excused?",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd2ZmMkl2dDR3V3k0ZzU0YV9EcEhFMmY5enpqcXFVZjNlSWhab1YyRENNcGFodkpLVFY3UmsxRVZMdnFIUm5zWkxXVTRwOEFTamFvdjI1YmpMNVFTR3NVZGh0ZE5UbWZBVGszSjFWOEVRSUNRanY3SW1iWVJQemR3bVFJbkh4aVR1LVowTXlqbXF0MEtEZ2VTejlsS0tGNWNyd2VWUVlKZThRU29QRTd0UmxkNl92MURvNnVZ?oc=5",
+"source": "Komani News",
+"date": "2026-12-31T09:19:12Z",
+"text": ""
+},
+{
+"title": "Human settlements minister warns Cape Town to prioritise informal settlement upgrades",
+"url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPc080TVU5SnV2UElTQW91M2k5QXY3MzczYlctdjFaaElLbExlbUdyNnd0bFhNVGJUSFFVeDY3R0pmbnZyT1JIX1d1Sm1lS2JRb3M1bHY0UjYwYUJZM0ZEck5GOWpfcmRrNDRUOVVwWWc1U3dWNV9FS1VoWTYtNGJXRDNtTHRpOHAxZkNORTBnY0JrY295T2hDdmVHckxrb0RrU1VOMmxPU0xLQUV0MktNLTRmVjI0NTNZS3BSWm5BMmc4eHRkeWhNb1MyTEVLQQ?oc=5",
+"source": "IOL",
+"date": "2026-12-31T09:01:12Z",
+"text": ""
+},
+{
+"title": "AfriForum blames Ramaphosa, ANC leaders for SA's AGOA exclusion",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZlZ5ZjlNNno5RzJwc0ZJck9GdkNnM21iQktzeENlTnZ5QnpBaVZiM0dvTWdaMVNxOVhvY0ZFbC1fTkNlTnUzQ0hWOHNiVnpHZGJkOURoRkRwc0V1NjNDcXlVMkkzVTZwamRXcnBKUFAycmxudjNsSjNPTTVvUXpoLXNoZWJLXy04ckIw?oc=5",
+"source": "eNCA",
+"date": "2026-12-31T08:57:55Z",
+"text": ""
+},
+{
+"title": "EFF ready to join GNU but will not work with DA and FF Plus, says Dlamini",
+"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcXZncUYzel8zWXFlNjVqU2YtQmpLMVJBZkt2UVZSWDVhcW1BV0ZoSzZ5NGQwX3NIUXJhLXJoQUt6OVBwUllOOVl1eG9Db2dGeFpMSlRWWmdaX1lMVFFOdzdaMU53NlhEWTVHNi02UFNyUWU3UEo1cGY2X01ENkJRLVNGUUhYdmZXRnUwS2R2dk9pdEhtWk5rdzFmZW9VQmpTS0hNdXN6UTV5VU1qTEhGaVhsWkc2S2c?oc=5",
+"source": "IOL",
+"date": "2026-12-31T08:30:24Z",
+"text": ""
+},
+{
+"title": "High Court dismisses Mbalula’s bid over Andile Lungisa’s ANC reinstatement",
+"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ2MtcTJMMXdobDYxcE5Cb3ZkN3drVDU2WnZPcnp0RE9kbGlfbUwwVHVKV205cUF3enlLRlpoNW9PVXA3OTNjZnYwankwaElOTllRZVBsbTdMVUhmb0laampDUXFfQU45RURQdXFycW5Pcng2RE5wRXBBa1JOdnVMVWNtYXktMEpDOEthLUFiWGlIbXBkMUllaVI5MndxeVpJOEFXUDA3NElwZE1VZk9JLVplczNSMkE?oc=5",
+"source": "IOL",
+"date": "2026-12-31T08:15:32Z",
+"text": ""
+},
+{
+"title": "President Ramaphosa urges South Africans to enter 2027 with hope and determination",
+"url": "https://www.sanews.gov.za/south-africa/president-ramaphosa-urges-south-africans-enter-2027-hope-and-determination",
+"source": "SAnews",
+"date": "2026-12-31T08:10:39Z",
+"text": "President Ramaphosa urges South Africans to enter 2027 with hope and determination President Cyril Ramaphosa has urged South Africans to enter 2027…"
+},
+{
+"title": "UKZN webinar to tackle South Africa’s post-election coalition politics",
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObG5hY3BiWjNrZk0tYnRuSTdGU1V4TXBvUzF4aHNYSm5DRm5ielNsWTJuaHdsOUI2bE8tUm5Qa2FaNVNwVUdGMWVKeWw5VUdqWnlYdzZLby1vSnVqczBVaGF1Yjk1cUNIZF9WWW1LRUVnWWZyWWFJMDhsS256S21jcFNCM2RDZ3Awd1J1VEFYZTZzODA3SUo2V19PU3gyb1I2X3lNN21TU2RmWVVYeGJNdEE5SmJVZkt2?oc=5",
+"source": "IOL",
+"date": "2026-12-31T07:29:36Z",
+"text": ""
+},
+{
+"title": "WATCH | Will Cyril Ramaphosa resign? President faces tough questions as MK Party demands he steps down",
+"url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOEt3V3FfWVlVNkc3MzJ1QXdJbHJBNHdlOHNZWWNBLWtKRWt6SV94ZWQ3a21TbjQ3VlZ5Rm9lM29WOV9ycDVSQ1VGOVFLTzdGNzNFUXd1VmZOS1VyS0JkYkFtQU4tS3luV1VGM3pYOGJoeGM4OGV6eF9pdmhTUGNNNnRRMmdmVmptTE9lNkY3NWxyaDlzX3FNbkZRZmV3VnI2UTdrX3pzWkRpdXEwZFB0ZnhfWkxkS0VJcU9neGJ3QkJ6c05fMWJSRE9GeVBKaXZnRkhZdVY1X2tIaWEwNnBZMmdyUQ?oc=5",
+"source": "IOL",
+"date": "2026-12-31T07:16:35Z",
+"text": ""
+},
+{
+"title": "Mokonyane says ANC will not abandon Cuba ties despite possible US backlash",
+"url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaFZFMTh3d3lsNm9HWnBPRFNtbTZsRUtVNlFTZUpzQlRaWjlnYWFaU2RzQ1lGNjZYTDUxTUlfeWdRNDdlTlAyTVRhMVpSQzlQQl9MeUNlUGxNekVoR1BTcWVJdHhHN1R5YWdldkVZUllJdmo1aTYxQUZuX0liakc0VE5xRWx6X3MyU3RYb3YtZVdrbWlRRXNOMTZSRmYxcGVRWnF5WVVlbDRQek9XSS1wdVowaVVVcUtDRFpTejgxNGhPOU45V2c?oc=5",
+"source": "IOL",
+"date": "2026-12-31T07:15:39Z",
+"text": ""
+},
+{
+"title": "Tankers deployed to address Ba-Phalaborwa Local Municipality water challenges",
+"url": "https://www.sanews.gov.za/south-africa/tankers-deployed-address-ba-phalaborwa-local-municipality-water-challenges",
+"source": "SAnews",
+"date": "2026-12-31T07:13:04Z",
+"text": "Tankers deployed to address Ba-Phalaborwa Local Municipality water challenges As part of the response to the water supply crisis in the Ba-Phalaborwa…"
+},
+{
+"title": "After 30 years, is the ANC’s domination of South African politics fading?",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVE10aFNkSVlySnpyaXFHOWw2djkwaEFwNWVZaWRNNUJ6RU9GNHRHdlBwZUZPRGUxSEkxMnRLZzFXcTQ0REFSbmVsQ1FQeXpTbExtaWF2X3JmRThmRk82WktQaGxmQnVNNGVxRXlndjdFY3V2YjVyNG4yRmRzZTZsUUc4TEZDN05XeWRjSmktQmsyaUNyd0lYaE5LZWdYQUxK?oc=5",
+"source": "The Guardian",
+"date": "2026-12-31T06:02:00Z",
+"text": ""
+},
+{
+"title": "After 30 years, is the ANC’s domination of South African politics fading? · EIA",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQkNhUWdla2ZWT2NiUzVtYjdMN285bDR5V0pIaFhWVjdycjhhTWs3VVBrTkNaOVMxQ25yMzVoN2RxWG9adlFYMTktSmhoeDAzcjMzYmY5MU5UdU82MGsyejR5bjZYS1J3Tl9ZQl9JaUJCdzJkOXB2NUNNQnNRNEtUQm1nWlo4UW55OGdfUzBn?oc=5",
+"source": "eia.media",
+"date": "2026-12-31T06:00:44Z",
+"text": ""
+},
+{
+"title": "US military action against Cuba could further destabilise international relations: ANC",
+"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcGVDZzB6bHVmaWFhN0ZVWlRHMnlFdG1DNVFFUU9FWkg0YktoRXYtaUFhYmNpcVE5cUZjUEp2RjQtVkJoZmduTGRpUjVtSGNka1poa1lnbEQ2TjQ5bVlDSjUxOU1RSHlCV20ySnBTRDE1R3NnQmRSZTYwZjJsNEMtMWgxb21ReC03a0dDMDg3OXVDWHFwQWVLLVJFek1URUgtaHV6M3B5VDd5WWZxcHBmaEg0Q2daNXR3ZkE?oc=5",
+"source": "EWN",
+"date": "2026-12-31T05:42:58Z",
+"text": ""
+},
+{
+"title": "2026 in review: ANC losses, political upheaval and South Africa’s fragile recovery",
+"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWnkwV1hfNWxkdXpRZkNiMzNaU19qeHVhU0Q3elJvbjB1TmZsRWctemMxNXpuTEJTZFZjQ0NkYzdsdnU5QWl1Wk9UdjhPWTVub2RxWUtmalpyWmNncHdFSWc2a2tJMDRjRWNBNG9CZWNhN3hZTmxsRXpLY0RwWl8wdXlsSjgwMlpnazVWaExObVhVUm14UTJvanQtbmNjWmdsZzJ5a2VfXzFIRUNBY043T3VTR1hMZzE2ckEzcDBoeHI?oc=5",
+"source": "thenational.co.za",
+"date": "2026-12-31T02:00:00Z",
+"text": ""
+},
+{
+"title": "South Africa: Parliament’s 2026 Year-End Statement",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVjB6cncyeTY1UnVWZzJqQW1PZ29pTENzV1NBUkZ6WUNGZF9nbkNaNGtHWnR2V2dqT0dJczdQSnZXVTRaQkhPdDVRNzVJbHp5cFg2dXh1eEZrUWt2S011emw3YThVZklqTkw1UldzeHFqMVVlZGhnbzlPZS02dGFLUTRIQnZzaHBSXzMzYzF5LUdDMUE?oc=5",
+"source": "The St Kitts Nevis Observer",
+"date": "2026-12-31T01:32:07Z",
+"text": ""
+},
+{
+"title": "ANC explains decision to approach Electoral Court over candidates list debacle with IEC",
+"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPblhMMjAwNlhaTlJCZUpNdjNjUUxfNXF3RThGNUx3NENoeUp3dkJ5VzVVZWE1NG1zd3ZSLUxzQVBJaE0yZHlyM0FuZFU5NnBOVzJkbnp3UUJBUjR2Mkc1SnJFaFYtc1hXSU1BUG5qYlh2ZXVSNzRoVkoxbTlpNTNPS2NoVHQxMGxEc3prYVFwUkZIak9fa3NuV0k3R1lhR0FHal9NZWZ5WU1ydWVEbS1F?oc=5",
+"source": "EWN",
+"date": "2026-12-30T19:08:46Z",
+"text": ""
+},
 {
 "title": "US strikes on Cuba about ‘self-enrichment’, says ANC’s deputy secretary-general",
 "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTlUxbjlvTXk0YlRqQzgwTGxPY2ViakktSlcxakl4dGtpNVRuUWhPNkxlY25aQTNGTllWSncwOHRJbUxDdG5MODhueTdHb2NLTF9RUEdyVjBReThyZ0FTeFkzTFpNNTVFVkhZR1V2WFF2Znl2RVhMMVRtbzlkYURPcXJSX0c4dV9KeGpIVXFKUzBiS0VDZGhsTWxlZkQ0Q1Q1LXlrRzcwcHdHMDN4SGY0QWFESHlVMWF3WElQak4zSm1FRnc?oc=5",
@@ -444,128 +563,51 @@
 "source": "IOL",
 "date": "2026-12-29T09:35:18Z",
 "text": ""
-},
-{
-"title": "Ramaphosa hits back at Mbeki and Zuma over ANC’s electoral decline comments",
-"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa09XN3pkTzNOOE4tMVpKOWtIeDZTbE95LXNGUEFjaVlkcmV4X3NuN1BTRFkyRHlQYmFnQkgxUTY5bXF6RlQtb3g1Y2xMYndSUkJReUZ6bWhMNUZMYlMzSEJrSGRKUnh5MXRiN051TjFaeGMzbFM0MmEtMlE1LVB5LWJ3NDZJZE1XTVZLOUw5cUhtWXR5c0NrMVhWTDhoM3RaeEMzMFpzLWFscURaZjF1T2stVzFIb2pnd2c?oc=5",
-"source": "IOL",
-"date": "2026-12-29T08:43:44Z",
-"text": ""
-},
-{
-"title": "'No need to panic' — Coalition partners tell Gauteng to calm down as EFF walks out",
-"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbkRlal9OOXNlQzYwMWlqeFpENmxGOWtWNk1LQlFrZDJ1VXZ5MlBuRVBiak93bnR6aEtzNFdmdGNRTG10MXNIYnlZNVhVdmQ1UHBPYVpPSXZLMlZ5Y1lRVUtMMno3S1Z5TnM0VE9aejNEbElNZEd4alI1b1JTM2o2OGtPSEp2VnRIN1F4MWtvVXZtR3p2N0YyOWpMdHpCTUNINVR4Njg3Z2JEOWk2dlhrZ2pnaEhualVvdU85Y3ZFVQ?oc=5",
-"source": "IOL",
-"date": "2026-12-29T08:29:41Z",
-"text": ""
-},
-{
-"title": "WATCH: DA says KwaZulu-Natal unity government unaffected by municipal coalition changes",
-"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMW04ZlVlZ2N3SWQzaUlHVnBqUVgwaVFuaHQzZ3V5cnY2OHlOblpLM2tTaVg4aHNDelJsVDBKU201SFJWZ3VEZ0R2QS1MTVF2cHBYdXNNbDB0ZGplcTNNZE1NaXpxZTNRYUQ0T3lBd19oNUU0LVZ4a19YQnFQR1RYUzFTdkN2cUlJZjIxcVRoXzdtUUpWcndZWGdCZmJkM1Q0WWU0VFA2ZkNwVGJUemJxWnQ1YVNxLVBNMlQ5NnhjXzVLYm5CQnhCNmZCVQ?oc=5",
-"source": "IOL",
-"date": "2026-12-29T08:29:00Z",
-"text": ""
-},
-{
-"title": "‘Stop killing women’: Minister’s urgent plea to South African men",
-"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYzZMeHlDYzFsQ0o2Uy0xMHo4bDF2X0JReVFVb2tRZV9KT0F6V1hHRVM4aVJRR0UzSm0yN1JyUUZ0TGcyUVlBYVVsVElHeERueG9GUHFQbWtzWGZJeWFLaFB5STBPN2V2Qm9YUkVQNHdiOEJmTUQ4RVVOVlhPTVJBVEhzdnRtZ0tHdXlOM2NTMks1MVFfbFp0anBlWUdjWjg?oc=5",
-"source": "African Insider",
-"date": "2026-12-29T05:12:15Z",
-"text": ""
-},
-{
-"title": "EFF rejects Ekurhuleni MMC deal, accuses ANC and ActionSA of bad faith",
-"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYmhzdWRSZ1lvUXRwX0N4NGxGcVJSamU2VkhtUTRVZ2JCY21hN2lTVUVPT2pyRUM4WHZ5NEFRUzE4NUU5eEROcEpjME5SNVZXcmhKN2NNTDdLaWNZOHpaU1llVEdZd2hGUG42bmp0U3gtWnN1S2lDMWlhcTlLNFUzdUIzcXNNbEZ0SUp3bkZPTGpscS1IX0tzZmFqWlRoVVk5ZkhYc1RQU1JqWUotbUVRZTlJMA?oc=5",
-"source": "IOL",
-"date": "2026-12-29T02:36:49Z",
-"text": ""
-},
-{
-"title": "DA says it offered ANC mayoral posts to prevent MK Party control in KZN",
-"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbnRsbGY4ejlKSjNWTWRvbHVpVHo2RDRIRnk2ODJZZ3BfaFZaYU1SRG9sTWl0QXl2dzhRMU1LOHJFaWRHU1F0QmhXdEhRUFhXaU4yTmJaR1lENF9vTWRtTnpHSUJVSWVJLTNBcEV1aEh4NkdtdUNrUG9ZZHFVVllKbHdpbUpFWE9aWHF1VkQ5Nm1qb19sR1FQdnRkRzVINTAxeWQzWi1lV3Q5SW0zLUJYSGxXRC1Jekk?oc=5",
-"source": "IOL",
-"date": "2026-12-29T00:00:58Z",
-"text": ""
-},
-{
-"title": "Former South African minister shares heartfelt tribute to late Sbahle Mpisane",
-"url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeldTaF9MVmEyTkJjTFl2NzgzWURKMW9NYmdia0plXzZYRndSSzFEN3dELV9wdjdNdGJvOHFVNnhwcVFncUcxMTBCUnpOdTRfOGx5LVlfcmJxbmhYS2lKZmJsY0hBWTlUOUg4aDZSelM0Wm5UYXFLc1IwcHRnSHNPRkt6Vlg1WDZ6QUZ0YjFqaTZycmMyUFpPZDgydnV4cUduck5waVpfUkgycll6RThJVFVybkpQMzdDWkt4MkZmVWgxUHBnNWE3TG1Cdm8?oc=5",
-"source": "Yen News",
-"date": "2026-12-28T22:41:43Z",
-"text": ""
-},
-{
-"title": "US AT WAR: SA demands UN action as Cuban President says US wants to ‘exterminate’ his country",
-"url": "https://www.dailymaverick.co.za/article/2026-12-28-cuba-rejects-us-claims-of-weapons-threat-after-strikes/",
-"source": "Daily Maverick",
-"date": "2026-12-28T22:08:31Z",
-"text": "Cuba has firmly denied US claims that it has offensive weapons, condemning recent American strikes as unjustified and warning that any aggression…"
-},
-{
-"title": "It’s not an insult to be gay – South African minister tells critics",
-"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVk9fN21HODJMRUs1ZmdGVU9ta0NobWFEeUdRNnUzcVVkM0JVQ3R0RTRnS2tYYUVvWGU1cUxKb1kzMGxoWWJiVUxiSFlibkxjTXpNQWtwZE9zeWRpcnFDWVExWDc5VEI0enpCRUlhNDZ6Uzc3ajhHUEQ3Z1RDUjFHVkdQS3pJSHoxX3lOUkYxM3pUTEN1ZUUzS2Z2OHpaT1FWS3FzMVBOUTR2Y0tfMnNfZg?oc=5",
-"source": "Graphic Online",
-"date": "2026-12-28T22:05:26Z",
-"text": ""
-},
-{
-"title": "The Makana mistake — Black and poor under the ANC? Bad luck",
-"url": "https://www.dailymaverick.co.za/opinionista/2026-12-28-the-makana-mistake-black-and-poor-under-the-anc-bad-luck/",
-"source": "Daily Maverick",
-"date": "2026-12-28T19:30:35Z",
-"text": "Makana is a great laboratory for exploring practical initiatives as we have everything we need here: close proximity of rich and poor, a…"
-},
-{
-"title": "ANC Demands Urgent UN Security Council Meeting After US Military Strikes on Cuba",
-"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObHdrd2lBeFNsemVSNXZ4c2xFX1VtZUpTUG90WEJmVzlraDZ0VTdPZ04zY242Mk9KajdJSjczT0FxNFlHTi1tLXNrQlhBZmQxVUlkbmJWSjdkY1pOaVVYaklENDl4dVhMOWU1OG9SVXRCX3VCZFUzLVU1MWtVNXJSTzZOWktxMkprcjRsWTRuTm5sUUhnM3Rza1ZScG9RZjNlRGNiak8yc0pLYktJ?oc=5",
-"source": "Briefly News",
-"date": "2026-12-28T16:20:00Z",
-"text": ""
-},
-{
-"title": "South Africa’s ANC Condemns US Military Strikes Against Cuba, Calls For Emergency UN Session Over Threat To World Peace",
-"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLWNiSHFaY1V5WnBMWXBOZ2drRnhzM0xiTHJWdEQ4TDZ1UnZSMnlheUNYWHR0aWk2WjM3ZlprZ2ZRVzRHOXFyd1UxeExxLUh2Vkd6VW1ObERaOF9GVEV3OGg3WWo5ajVkXy1qTVBJUUZpdXNmQVEwZnpWZHk3MlRHN0tvZ0hTWUJvUGx1M0NrYzBfQnliNWMwcHY1RUlmWlJ0MDZ5ZFNGWHZZUkI5cW5kaGZydHFJbnpEeXFEZjJwSktKeDQ?oc=5",
-"source": "Sahara Reporters",
-"date": "2026-12-28T14:01:59Z",
-"text": ""
-},
-{
-"title": "Local Elections 2026: DA surges, ANC slides and metros face massive coalition test",
-"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORFBiRnlpYzZKTUtKbFg1ZFF0TzFJNy1CVktmS053NXJyNmgtcU53eGNjdmNrR3RockVlcTJiYXB1M0RoMjNXTkVTVVF3VEJlTUk2cXMxcFhJQnRHaXlxS0UzTWwzd3l4aWt3WmcyOG5RNXNGeFE1Qzh1TXhvMnJMTzhnWDh6bGNyQmRNREZFUUhUQ3I5S1dzNHJEVElFR0JiR1BmZG5R?oc=5",
-"source": "EWN",
-"date": "2026-12-28T12:53:42Z",
-"text": ""
-},
-{
-"title": "Municipalities submit plans to address women, girls' safety",
-"url": "https://www.sanews.gov.za/south-africa/municipalities-submit-plans-address-women-girls-safety",
-"source": "SAnews",
-"date": "2026-12-28T12:39:17Z",
-"text": "Municipalities submit plans to address women, girls' safety At least 95 out of South Africa’s 257 municipalities have submitted plans to address…"
-},
-{
-"title": "Clarence Munyai Tributes: South Africa’s Sports Minister Hails Sprinter’s Legacy",
-"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZVo3eDU0X05pajN1eTlsM1d5b1ozNGMxb094dlhmQ0RVb1g3T3hSVUwzZzVpZEtOc1lpZ1JXZFoxX0dIVHZ5cHoxa1BwRmpZcXlTa1RVT09Rd0g0ZnpnUXZ3SzJQVUx6UzRETlpfSkt0X24yWTFKaENhR0lBQ00zVzZuQ0RPVl9kemhva29RSEo5RS13UERjUEY4NnU3TEVyY1JCWXNrTFo2RlhtNzN5WGdsc0NEZw?oc=5",
-"source": "Around Prague",
-"date": "2026-12-28T12:26:39Z",
-"text": ""
-},
-{
-"title": "Niehaus slams SA government for offering Cuba only words after US strikes",
-"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTkhLd1NkZEM5Ync2MDNCRTBUMFplQzM4RmRUTGZJcGtna25SZ1M1Y2F4YnEtVnVhY3hULXBSdFNxdXJFZWY4TkZqd21CZEttVUN1WGZkS1NBTHRhZFZack5zVHF1aG1PMHRTSXR0ZVlKazF6YUJ1S0ZNYVN4Q00wdVhIUlFEdUdmZkNhYkp0VG96M0RXRkNua3Uxbl81cVRqZFhsNUdpcFVFd04x?oc=5",
-"source": "Briefly News",
-"date": "2026-12-28T10:54:51Z",
-"text": ""
-},
-{
-"title": "South Africa’s foreign minister reacts to Cuba strikes",
-"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYTc3dWo5NXNsb1pKTW40ak1LS0dfSVBXdnlmMnpTN194MW1ZTVhlUEhxdG92RGVhSmhDUUh0RURmSlJ5aXRVeE9pN1FscjhaeW55YTl3YVJqQzdpbi1maS01cEdfeGVlZ3djdkc4TExWdHg2Y2ZPT0E3Q0VSZ3dITWRSNnVpaWg1Y0owUE5MSzZnZ2hpSnVEZDEtWdIBlwFBVV95cUxOUWV4YnZLMDlqVk1vVTY5cHBybkRKZFdyejhSeW5BbVJaQ0pfOE1XS0NBVDEySDQ4SWYyOXRXYmhLUDdaZmticWNtaHNnU3ZaN19ISU5RUU5MODBzaWJjRy03R0FtOGVUcnQxV2NfY2dXeXNQUXhCQWNRN2o3RWtXUXF4dWEyc2FUQ2R6RlVDZ1NjXy1uSlVZ?oc=5",
-"source": "The News International",
-"date": "2026-12-28T10:24:00Z",
-"text": ""
 }
 ],
 "worldBusiness": [
+{
+"title": "Household energy bills forecast to fall in spring - but by just 1%",
+"url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+"source": "BBC",
+"date": "2026-12-31T09:21:59Z",
+"text": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts."
+},
+{
+"title": "Bet365 boss gets £276m payout but profits fall",
+"url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+"source": "BBC",
+"date": "2026-12-31T08:11:04Z",
+"text": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%."
+},
+{
+"title": "Trump signs legislation to ban Chinese cars from US market",
+"url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+"source": "BBC",
+"date": "2026-12-31T07:20:23Z",
+"text": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
+},
+{
+"title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+"url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+"source": "BBC",
+"date": "2026-12-31T01:52:39Z",
+"text": "The retailer shut down its website earlier this month after hackers gained access to its systems."
+},
+{
+"title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+"url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+"source": "BBC",
+"date": "2026-12-31T00:07:05Z",
+"text": "Questions are being raised about Britain's energy security and the system's increasing cost."
+},
+{
+"title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+"url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+"source": "The Guardian",
+"date": "2026-12-30T21:20:02Z",
+"text": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve…"
+},
 {
 "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
 "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
@@ -803,57 +845,197 @@
 "source": "The Guardian",
 "date": "2026-12-29T03:00:37Z",
 "text": "Virginia man Jon Ganz was rebuilding his life after spending more than two decades in prison for a horrific crime. Last year he got a prompt on his…"
-},
-{
-"title": "London has had biggest exodus of residents among global capitals, says OECD",
-"url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
-"source": "The Guardian",
-"date": "2026-12-28T19:39:02Z",
-"text": "Economists call for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UK London has experienced the largest…"
-},
-{
-"title": "Poundstretcher nears administration, putting thousands of jobs at risk",
-"url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
-"source": "The Guardian",
-"date": "2026-12-28T17:46:51Z",
-"text": "Notice to kick off process reportedly expected as early as Tuesday after efforts to find viable offer for retailer fail The budget retail chain…"
-},
-{
-"title": "New immigration rules are a threat to Britain’s economy | Letters",
-"url": "https://www.theguardian.com/uk-news/2026/dec/28/new-immigration-rules-are-a-threat-to-britains-economy",
-"source": "The Guardian",
-"date": "2026-12-28T17:04:50Z",
-"text": "Dr Andi Hoxhaj says deterring international talent will impact Andy Burnham’s 10-year plan for economic growth and innovation Andy Burnham cannot…"
-},
-{
-"title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
-"url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-"source": "CNBC",
-"date": "2026-12-28T16:52:31Z",
-"text": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline."
-},
-{
-"title": "This festive season, log off the ‘pre-loved’ apps. It’ll be good for charity shops – and your sanity | Frances Ryan",
-"url": "https://www.theguardian.com/commentisfree/2026/dec/28/pre-loved-apps-charity-shops-cost-of-living-crisis-vinted-ebay",
-"source": "The Guardian",
-"date": "2026-12-28T16:00:23Z",
-"text": "Amid a cost of living crisis, it’s no surprise the online resale market is booming. But before you list an unwanted pair of gifted socks, think twice…"
-},
-{
-"title": "‘Just give him a chance’: Andy Burnham’s constituents on his first months in office",
-"url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester",
-"source": "The Guardian",
-"date": "2026-12-28T15:00:23Z",
-"text": "People in Ashton-in-Makerfield, Greater Manchester, reflect on being represented by the new prime minister A year ago, the market town of…"
 }
 ],
 "worldPolitics": [
 {
-"title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
+"title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+"url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+"source": "The Guardian",
+"date": "2026-12-31T10:27:05Z",
+"text": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Donald Trump has banned the sale of Chinese cars in the US…"
+},
+{
+"title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+"url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+"source": "BBC",
+"date": "2026-12-31T10:21:51Z",
+"text": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
+},
+{
+"title": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
+"source": "Al Jazeera",
+"date": "2026-12-31T09:51:41Z",
+"text": "After more than three years of Israel’s genocidal war on Gaza, Palestinians are hoping 2027 brings peace and security."
+},
+{
+"title": "At least 4,400 died or missing at sea in 2026, UN Refugee Agency says",
+"url": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss",
+"source": "Al Jazeera",
+"date": "2026-12-31T09:50:37Z",
+"text": "Number of people ​dying or going missing rose by 15 percent to 2,233 on Mediterranean ​routes, UN data shows."
+},
+{
+"title": "Oil prices spike after reports Trump considering new strikes on Iran",
+"url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+"source": "Al Jazeera",
+"date": "2026-12-31T08:39:21Z",
+"text": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations."
+},
+{
+"title": "Hezbollah protesters block roads near Lebanon’s central bank",
+"url": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
+"source": "Al Jazeera",
+"date": "2026-12-31T08:36:54Z",
+"text": "The Central Bank of Lebanon has been at the heart of the ongoing dispute between Hezbollah and government."
+},
+{
+"title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+"url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+"source": "BBC",
+"date": "2026-12-31T08:35:33Z",
+"text": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
+},
+{
+"title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
+"source": "Al Jazeera",
+"date": "2026-12-31T08:06:57Z",
+"text": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike"
+},
+{
+"title": "Who can hold the US accountable for the Havana strike?",
+"url": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
+"source": "Al Jazeera",
+"date": "2026-12-31T07:24:23Z",
+"text": "The UN must not allow a permanent member of the Security Council to use the veto as a licence for impunity."
+},
+{
+"title": "Trump signs legislation to ban Chinese cars from US market",
+"url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+"source": "BBC",
+"date": "2026-12-31T07:20:23Z",
+"text": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
+},
+{
+"title": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
+"url": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
+"source": "Al Jazeera",
+"date": "2026-12-31T07:14:10Z",
+"text": "Sudanese families want to return home, reopen businesses and get their children back to school."
+},
+{
+"title": "Shamans in Peru urge peace, warn of natural disasters in 2027",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/shamans-in-peru-urge-peace-warn-of-natural-disasters-in-2027?traffic_source=rss",
+"source": "Al Jazeera",
+"date": "2026-12-31T07:07:48Z",
+"text": "A group of Shamans in Peru called for peace particularly between the United States and Cuba."
+},
+{
+"title": "Trump signs order banning money transfers to Somalia from or through US",
+"url": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss",
+"source": "Al Jazeera",
+"date": "2026-12-31T06:53:03Z",
+"text": "Trump bans money transfers to Somalia, where remittances account for nearly a quarter of the country’s GDP."
+},
+{
+"title": "New year ceasefire between Russia and Ukraine appears to be holding",
+"url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+"source": "BBC",
+"date": "2026-12-31T06:49:42Z",
+"text": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
+},
+{
+"title": "Former Liberia vice-president ordered back to prison over drug charges",
+"url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+"source": "BBC",
+"date": "2026-12-31T06:48:52Z",
+"text": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026"
+},
+{
+"title": "I study war for a living. Here’s why I’m hopeful about 2027",
+"url": "https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss",
+"source": "Al Jazeera",
+"date": "2026-12-31T06:35:08Z",
+"text": "The world is at war. But that’s not the whole story."
+},
+{
+"title": "Brazil’s president dismisses US claims about Cuba’s drone programme",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss",
+"source": "Al Jazeera",
+"date": "2026-12-31T06:24:18Z",
+"text": "Brazil’s president dismisses US claims about Cuba’s drone programme"
+},
+{
+"title": "Greek cabinet ministers barred from testifying in Predator spyware trial",
+"url": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
+"source": "The Guardian",
+"date": "2026-12-31T06:00:43Z",
+"text": "Government says ban is necessary to safeguard national security as appeal by surveillance firm founder is heard Greece’s government has banned…"
+},
+{
+"title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
+"url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
+"source": "The Guardian",
+"date": "2026-12-31T05:37:00Z",
+"text": "Customers of credit checking company, Equifax, also receive email about potentially fraudulent activity Get our breaking news email , free app or…"
+},
+{
+"title": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted",
+"url": "https://www.theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline",
+"source": "The Guardian",
+"date": "2026-12-31T05:00:40Z",
+"text": "President believes hostility stretches back before Islamic revolution – and oil appears to have much to do with it At face value, it’s just a number…"
+},
+{
+"title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
+"url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+"source": "The Guardian",
+"date": "2026-12-31T04:49:39Z",
+"text": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba…"
+},
+{
+"title": "Trump reportedly mulling new attacks on Iran",
+"url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+"source": "The Guardian",
+"date": "2026-12-31T02:29:02Z",
+"text": "Trump administration said to be frustrated by 10-month conflict and may act before Democrats seize control of Congress next week Donald Trump is…"
+},
+{
+"title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+"url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+"source": "BBC",
+"date": "2026-12-31T01:52:39Z",
+"text": "The retailer shut down its website earlier this month after hackers gained access to its systems."
+},
+{
+"title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+"url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+"source": "The Guardian",
+"date": "2026-12-30T23:18:16Z",
+"text": "Russian attacks came as Trump said call with Putin had left him with ‘strong feeling’ that Moscow wanted to end war Russia has launched a huge…"
+},
+{
+"title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
+"url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
+"source": "The Guardian",
+"date": "2026-12-30T22:30:00Z",
+"text": "British maritime agency reported tanker being struck by projectile at refinery on ⁠Red Sea coast Yemen’s Iran-aligned Houthis have attacked ⁠four…"
+},
+{
+"title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
 "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
 "source": "The Guardian",
-"date": "2026-12-30T19:55:55Z",
-"text": "Bruno Rodriguez says US government ‘convened meeting at Mar-a-Lago with sole aim of imposing or buying complicity of certain governments’ Images of…"
+"date": "2026-12-30T22:27:55Z",
+"text": "This live blog is now closed. You can read our latest full report here: Cuban president vows never to surrender The Castros who could be key to how…"
+},
+{
+"title": "Watch: On the ground in Cuba after US strikes",
+"url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+"source": "BBC",
+"date": "2026-12-30T19:59:03Z",
+"text": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\"…"
 },
 {
 "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
@@ -945,191 +1127,30 @@
 "source": "The Guardian",
 "date": "2026-12-30T16:02:46Z",
 "text": "Attacks came as US president said fresh call with Russian counterpart had left him with ‘strong feeling’ that Moscow wanted to end war Russia has…"
-},
-{
-"title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
-"source": "Al Jazeera",
-"date": "2026-12-30T15:31:35Z",
-"text": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv."
-},
-{
-"title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
-"url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
-"source": "Al Jazeera",
-"date": "2026-12-30T15:25:56Z",
-"text": "Sudan's foreign minister told Al Jazeera that they have 'neutralised' the group that attacked its border with Ethiopia."
-},
-{
-"title": "Germany questions legality of US strikes on Cuba",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
-"source": "Al Jazeera",
-"date": "2026-12-30T15:02:12Z",
-"text": "Germany has said the US strikes on Cuba have no basis in international law."
-},
-{
-"title": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
-"url": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
-"source": "Al Jazeera",
-"date": "2026-12-30T14:26:40Z",
-"text": "After nearly two years of tariffs, none of the stated goals of more manufacturing, jobs and tax revenue have come true."
-},
-{
-"title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
-"url": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
-"source": "The Guardian",
-"date": "2026-12-30T14:00:25Z",
-"text": "Attorney general Michelle Rowland tries to convince creative industry that Labor’s plans will be ‘AI the Australian way’ Get our breaking news email…"
-},
-{
-"title": "What reasons are US leaders giving for Cuba strikes?",
-"url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-"source": "BBC",
-"date": "2026-12-30T11:43:44Z",
-"text": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched."
-},
-{
-"title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
-"url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-"source": "The Guardian",
-"date": "2026-12-30T10:18:25Z",
-"text": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from Iran US isolated as…"
-},
-{
-"title": "Amsterdam protesters condemn US military strikes on Cuba",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
-"source": "Al Jazeera",
-"date": "2026-12-30T10:15:46Z",
-"text": "Amsterdam became the latest city to see protests against US military intervention in Cuba"
-},
-{
-"title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
-"url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
-"source": "Al Jazeera",
-"date": "2026-12-30T09:16:55Z",
-"text": "Flooding at 16 displacement sites affects more than 3,100 people as crews struggle with shortages of pumps and fuel."
-},
-{
-"title": "Russian attacks on Ukraine kill at least one, trap miners underground",
-"url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
-"source": "Al Jazeera",
-"date": "2026-12-30T09:10:03Z",
-"text": "Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect."
-},
-{
-"title": "Mongolia names 11-year-old boy as its highest Buddhist leader",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss",
-"source": "Al Jazeera",
-"date": "2026-12-30T09:00:49Z",
-"text": "An 11-year-old boy has been enthroned as Mongolia’s most senior Buddhist leader."
-},
-{
-"title": "London councils maintain ‘inhumane’ policy of rehousing homeless families hundreds of miles away",
-"url": "https://www.theguardian.com/society/2026/dec/30/london-councils-maintain-inhumane-policy-of-rehousing-homeless-families-hundreds-of-miles-away",
-"source": "The Guardian",
-"date": "2026-12-30T09:00:16Z",
-"text": "Exclusive: Despite PM’s pledge to ban long-distance, out-of-area placements, private sector discharge policy continues London councils have continued…"
-},
-{
-"title": "UK house price growth flatlined in 2026 as Iran war drove up borrowing costs",
-"url": "https://www.theguardian.com/business/2026/dec/30/uk-house-price-growth-flatlined-iran-war-borrowing-costs",
-"source": "The Guardian",
-"date": "2026-12-30T08:50:31Z",
-"text": "Average price of home was £270,693 in December, a drop of 0.4% from month earlier, Nationwide says Business live – latest updates House price growth…"
-},
-{
-"title": "Turkiye says Russian-made S-400 missile systems have left the country",
-"url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
-"source": "Al Jazeera",
-"date": "2026-12-30T08:06:36Z",
-"text": "Ankara is transferring ownership of Russian S-400 defence systems as it plans to buy F-35 fighter jets from the US."
-},
-{
-"title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
-"url": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
-"source": "The Guardian",
-"date": "2026-12-30T08:00:13Z",
-"text": "John Feeley and others say profoundly different politics and histories make prospect of a ‘Cuban Delcy’ unlikely Donald Trump’s “tropical fever…"
-},
-{
-"title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-"url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-"source": "BBC",
-"date": "2026-12-30T07:34:28Z",
-"text": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\"."
-},
-{
-"title": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
-"url": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss",
-"source": "Al Jazeera",
-"date": "2026-12-30T07:24:08Z",
-"text": "Gaza correspondent Maram Humaid writes on trying to return to normal in Gaza, even when the reality is anything but that"
-},
-{
-"title": "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves",
-"url": "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves?traffic_source=rss",
-"source": "Al Jazeera",
-"date": "2026-12-30T06:05:55Z",
-"text": "Delhi-appointed administrator imposes regulations mandating additional clearance for boats carrying goods to islands."
-},
-{
-"title": "US isolated as UN security council members condemn attack on Cuba",
-"url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-"source": "The Guardian",
-"date": "2026-12-30T06:05:02Z",
-"text": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law The United States stood diplomatically…"
-},
-{
-"title": "Sudan’s year of war in numbers: Drones, displacement and hunger",
-"url": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
-"source": "Al Jazeera",
-"date": "2026-12-30T05:46:39Z",
-"text": "Drones cause the most confirmed civilian deaths in 2026 as food costs nearly quadruple and 33.7 million people need aid."
-},
-{
-"title": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
-"url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
-"source": "Al Jazeera",
-"date": "2026-12-30T05:30:00Z",
-"text": "Cuba denies holding talks with the US and rejects Trump's claims that it has been developing offensive weapons."
-},
-{
-"title": "China nearing completion of new military runway in disputed South China Sea",
-"url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
-"source": "The Guardian",
-"date": "2026-12-30T04:00:10Z",
-"text": "Two-mile Antelope Reef runway would allow Beijing to control strategic waterway and ‘coerce Vietnam’, experts say China is on track to complete a…"
-},
-{
-"title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
-"url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
-"source": "BBC",
-"date": "2026-12-30T03:31:51Z",
-"text": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat."
-},
-{
-"title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-"url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-"source": "BBC",
-"date": "2026-12-30T02:07:07Z",
-"text": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023."
-},
-{
-"title": "Cuba backlash at UN meeting puts distance between US and European allies",
-"url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-"source": "BBC",
-"date": "2026-12-30T01:33:11Z",
-"text": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies."
-},
-{
-"title": "US and Cuba trade verbal blows in tense UN security council meeting – as it happened",
-"url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-"source": "The Guardian",
-"date": "2026-12-30T00:19:55Z",
-"text": "This blog is now closed. See our full reports: US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images…"
 }
 ],
 "investing": [
+{
+"title": "Dollar strength drives down rand to R18 mark at year end",
+"url": "https://www.moneyweb.co.za/news/south-africa/dollar-strength-drives-down-rand-to-r18-mark-at-year-end/",
+"source": "Moneyweb",
+"date": "2026-12-31T07:37:32Z",
+"text": "SA currency has weakened around 9% in 2026."
+},
+{
+"title": "Ramaphosa urges business to back South Africa’s Davos investment pitch",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZFBrYy1IMlI3bTdtMkNHZC1WZHg3cW1VM3FNNzc4REtDMWs1ZEZTZWVVbGthSnVyOG52RWFlandfSXFmUi1VQ1RzekwyV0JtZ2MwbWFna3BwR3VkS1lxZ1pidnhPYmJ3V0I1NENCS0s4VVo1VmJ4V0xxWDRaN2xncHRsR1dVSFVMa0R5WlFTbERYWmtJX0RMbFBHWHdnRXFySkM2Rjk5TVZIQkg0Wk1HRV95QQ?oc=5",
+"source": "IOL",
+"date": "2026-12-31T01:47:54Z",
+"text": ""
+},
+{
+"title": "Anchor Capital’s 2026 mid-cap picks struggled to win investors",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTE5tcWpfOXRETld6dDhmN0hOTF9UeFRwZU9wZ3BjTTRtdW9FU0dKczZaamVwQWNBTG5yN1VaemJZaVlXWXNWU2t1V2tXWXRsTlcyMTE3ZG9VN1BUaDVmX2hSSFpqdWlxbHJqTFNXV2FoNXpnSkJUc0Y5YWZiMGVnNml1UkJHZ1RnSUZmZTMtMFVSTnl1Y0FJQjh3UjZXcTdlNWpYSG9mc2RuRzNn?oc=5",
+"source": "Moneyweb",
+"date": "2026-12-30T22:03:03Z",
+"text": ""
+},
 {
 "title": "Reach South Africa’s top financial decision-makers with sponsored articles on Daily Investor",
 "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdU1sOUtUUW4tTjVscHRqd3luSDBmN1hybG85UkI2dWRsRVUwZ1lqOHU0S0ZLU0V3WVFJUW40LWFpbFhjd1ZWQk9JcFVrNTdzSUg1RXpZSTY2N25rLWI2SmZTZk1IVXZuWGNIekd4V1AtdG9XS1VNRVIzYlVEVHpxOXFkeWVtamVVS3lmYkx2QjlrQThuU3djSGtLeGI1TWR3OURSVEVuTi1UZmVZTE1yTzVkQVdfWWJOWXdsUHQtZ3YtZG9kaEloR1VrbVBrcVZIcm1vWHBR?oc=5",
@@ -1166,6 +1187,13 @@
 "text": ""
 },
 {
+"title": "Clicks Group (JSE:CLS) - Stock Analysis",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSE1HXzV3ekxQVHJIV2ZMbTJwamVjSkRUYzl1Zkc4MFdHVDhGVDlrVzd6Mm85bXZya1cxamZjTW55ZldQWEhiV1NTTldjT3FGMDNxNjZRS0dWcWlnczRidm01aG50ak5mNGtBTko2R2IxOHVkRXFRVUlGWUx6S0g5WlVMSWk?oc=5",
+"source": "Simply Wall St",
+"date": "2026-12-29T08:00:00Z",
+"text": ""
+},
+{
 "title": "Global equity markets hit $157.8 trillion with Wall Street leading the race",
 "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMkZScVloMUUyT2hhdGhFUldVWnJKSTlwYmJpVGE4TWd5YlRpMnphXzIwT1VhZ3dDaTRjT1BRVEp4aUxHRFlkRTNNQ3dFX0dXRlRVM1VZNmpUdzl5VERwZUYyMkVsQ0JwOFA0WGJFZDA3bnNJMmpTekd5QUdaS1pXYXd4QkVpX0hlRGVfQzItVHk1UFNEUEpsWl9idi1scnRZcVlWU291YWtDR2hVZ1htMUFvY09PYzVSZVVGUjdDSHJKN1JoblE?oc=5",
 "source": "IOL",
@@ -1194,13 +1222,6 @@
 "text": "The rand weakened to R17.85 per dollar on Monday (28 December) after 'precision strikes' against Cuba by the United States sent investors into haven…"
 },
 {
-"title": "Sasol (JSE:SOL) - Stock Analysis",
-"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1EUHRMaHBFeF9GQi1PSk9IcnByVEwxaUlxcFdES1N2eWpKZmc1dEFGYnFnNzhfYldCZG5UMjR1NzRzaHRtTHRVWUZmWDZXX3k2SlVSSjAtcTJCY2VpMHlZUGl2N3JzOVVScEtkRUtGQQ?oc=5",
-"source": "Simply Wall St",
-"date": "2026-12-28T08:00:00Z",
-"text": ""
-},
-{
 "title": "Discovery (JSE:DSY) - Stock Analysis",
 "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53eGliRHJnM0VqRUdfQWwzY3VXNk4wZjl1akpRbnFkc1g3eEl2S3I4SzI1ZzRxa182MThGWjEwazltZHViZXpjWnRUazNVMjNZTHRkQ0xJWHRjN25vdnhFRXpWS0pvSXIyUFNJVnE0LXY0WFoy?oc=5",
 "source": "Simply Wall St",
@@ -1208,8 +1229,22 @@
 "text": ""
 },
 {
+"title": "Southern Sun (JSE:SSU) - Stock Analysis",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMkdyUGpLaFJPRy1tLTVtN2hRM0hwUk54QjdkUXMxdVFqaDA5YmJPN3hTVnpVdnhrb2JsVWtJQ1ZGZXlFcWNpYnhva0ZJTURtRFlNeVdJZUVTYlRQdHVoS2VpdVROVWI4SFg1ZmFCbjdxNVZRb0N0Zko5dVNxbUwtWElvZw?oc=5",
+"source": "Simply Wall St",
+"date": "2026-12-28T08:00:00Z",
+"text": ""
+},
+{
 "title": "Pepkor Holdings (JSE:PPH) - Stock Analysis",
 "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1NNHBGVW9GR3J3RFZMSnVDTUVfalFGRzd6YU9yTXRDTkJ6NTNIb1BaczF6cUdfN1M0cTloV1hnakJMOEdQUUpNZG5nRnZVTFMxMnFZTVAzSXJOeWRGVkRZT2M5TFlQbmRMbVdPNzhaNUVKUVhvS1V0Sw?oc=5",
+"source": "Simply Wall St",
+"date": "2026-12-28T08:00:00Z",
+"text": ""
+},
+{
+"title": "Datatec (JSE:DTC) - Stock Analysis",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfYlhTYkFRRGxabWN6dEUyaGphN3BUbm5IVVNsVk9uRy13SFVmZjQwcm1vbjh2VkNQaUR1VzB6QkJ0R3gwem5GOUhDSmZpczBPS1V5RjYzc1dZWHV5WVd3VktoamkzejJ1S1NZ?oc=5",
 "source": "Simply Wall St",
 "date": "2026-12-28T08:00:00Z",
 "text": ""
@@ -1224,6 +1259,20 @@
 {
 "title": "Transpaco (JSE:TPC) - Stock Analysis",
 "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94bGszMGNGYjJnZHNsbTlOb0VpSTF3SGxEbGotS2IxMHpuZVNyS1JVME1JMURvNmRjZ21uVTJsbzFoaUJPTW1zeFU4RWcwakR6ekxjRXBJakc3ZWJmOVBoMU1XemRwUU1CTDMzOEg4N1JJN3ZI?oc=5",
+"source": "Simply Wall St",
+"date": "2026-12-28T08:00:00Z",
+"text": ""
+},
+{
+"title": "Mpact (JSE:MPT) - Stock Analysis",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TMDV0a1ZYenNVbjFEcHpwaF9SS3l2UGEtWkNIbWxVUVc5OEctMzBhZFNlb2tXZWFWVFBxUkNDeXd4WkJiZGludXl5UnptdkVTN1JCckcwNmhHZ1hPSG1GM0E1a29JZkt5MUYzTlVMaw?oc=5",
+"source": "Simply Wall St",
+"date": "2026-12-28T08:00:00Z",
+"text": ""
+},
+{
+"title": "Sasol (JSE:SOL) - Stock Analysis",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1EUHRMaHBFeF9GQi1PSk9IcnByVEwxaUlxcFdES1N2eWpKZmc1dEFGYnFnNzhfYldCZG5UMjR1NzRzaHRtTHRVWUZmWDZXX3k2SlVSSjAtcTJCY2VpMHlZUGl2N3JzOVVScEtkRUtGQQ?oc=5",
 "source": "Simply Wall St",
 "date": "2026-12-28T08:00:00Z",
 "text": ""
