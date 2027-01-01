@@ -1,19 +1,19 @@
 {
-"updated": "2027-01-01T10:57:50Z",
+"updated": "2027-01-01T20:58:47Z",
 "funding": [
+{
+"title": "Week 53: Africa and Middle East Startup Funding",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QQ1pRWVNBOGNJU0NSdElER1FNUndjWXVuSklGSWlmLXRqNVc4Y3NUdUI0TERCUXhJUlVGd1ROYU5HMFRSUGI0ZmtqY05KYkVLd2dyc2hubWJfajVLcjhwU3FWZVNwZFMzM00yYkxVZGxfRE82RFE?oc=5",
+"source": "Techloy",
+"date": "2027-01-01T09:55:54Z",
+"first": "2027-01-01T09:32:21Z"
+},
 {
 "title": "AfricaTech Prize 2027 for African Startups",
 "url": "https://opportunitydesk.org/2027/01/01/africatech-prize-2027/",
 "source": "Opportunity Desk",
 "date": "2027-01-01T09:35:57Z",
 "first": "2027-01-01T09:35:57Z"
-},
-{
-"title": "Week 53: Africa and Middle East Startup Funding",
-"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QQ1pRWVNBOGNJU0NSdElER1FNUndjWXVuSklGSWlmLXRqNVc4Y3NUdUI0TERCUXhJUlVGd1ROYU5HMFRSUGI0ZmtqY05KYkVLd2dyc2hubWJfajVLcjhwU3FWZVNwZFMzM00yYkxVZGxfRE82RFE?oc=5",
-"source": "Techloy",
-"date": "2027-01-01T09:32:21Z",
-"first": "2027-01-01T09:32:21Z"
 },
 {
 "title": "African Youth Climate Hub 2027: Applications Open for the Fourth Edition of the Climate Innovation Incubation Programme",
@@ -31,7 +31,7 @@
 },
 {
 "title": "AfricaTech Prize 2027 for African Startups to Pitch at VivaTech in Paris, France (€1,500 travel support plus accommodation during VivaTech 2027)",
-"url": "https://www.opportunitiesforafricans.com/africatech-prize-2027-for-african-startups-to-pitch-at-vivatech/",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc2duYWRkeFdvOWp6MzRqOFU5ZElnTE5OTDE5T0FkcUlwdVl1Z2RoV2t6YVFXOEhGTDRGWnpINlVIdHl2WVJpSmQxVHdrX2VpSkc1ZmFrSm1VMTNJdEw4cFZKRjVZamU1WW16c1BWT2xueUFBQ1BFRFBnS0Z2V290Y3RSTk9NRjJJQ2l6N04tU3AycV8xd1ZnbmpoT0ladmdwQ3Q0cHRkeWU?oc=5",
 "source": "Opportunities For Africans",
 "date": "2026-12-31T14:27:24Z",
 "first": "2026-12-31T14:27:24Z"
@@ -1166,6 +1166,17 @@
 "date": "2026-12-21T00:00:00Z",
 "sector": "Trade & services",
 "first": "2026-12-21T00:00:00Z"
+},
+{
+"id": "t183185",
+"title": "Provision of Leased Printing Equipment: Multifunction Copier Rental, Maintenance and Consumable for a period of Thirty-Six (36) months.",
+"url": "https://www.etenders.gov.za/home/Download?blobName=cb6a87bd-b95f-49d0-8da6-b1c80fd85777.pdf&downloadedFileName=WCCETC%20SCM%202026%2004%20Printers.pdf",
+"ref": "WCCETC/SCM/2026/04",
+"source": "Western Cape - Community Education and Training College",
+"closes": "2027-01-29T04:30:00Z",
+"date": "2027-01-01T00:00:00Z",
+"first": "2027-01-01T00:00:00Z",
+"sector": "Trade & services"
 },
 {
 "id": "t182883",
